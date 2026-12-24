@@ -6,13 +6,20 @@ export async function loadMaster(fetcher=fetch){
   if(!response.ok)throw new Error("HTTP "+response.status);
   const rows=await response.json();
   const expected=new Set(Array.from({length:25},(_,i)=>"SV-"+String(i+1).padStart(2,"0")));
-  if(!Array.isArray(rows)||rows.length!==25||!rows.every(r=>r&&typeof r.name==="string"&&expected.delete(r.id)))throw new Error("Invalid master");
+  const sites=new Set(["PA-BIOMUSEO-01","PA-ANCON-01","PA-PNM-01"]);
+  const seen=new Set();
+  if(!Array.isArray(rows)||!rows.every(r=>r&&typeof r.name==="string"&&!seen.has(r.id)&&(expected.has(r.id)&&r.country==="SV"||sites.has(r.id)&&r.country==="PA")&&seen.add(r.id))||[...expected].some(id=>!seen.has(id)))throw new Error("Invalid master");
   const gr=await fetcher(GEOMETRY_URL,{cache:"no-store"});
   if(!gr.ok)throw new Error("Geometry HTTP "+gr.status);
   const geometry=await gr.json();
   const records=geometry.cooperatives;
-  if(!records||Object.keys(records).length!==rows.length)throw new Error("Geometry ID mismatch");
+  if(!records||Object.keys(records).length!==expected.size)throw new Error("Geometry ID mismatch");
   return rows.map(row=>{
+    if(row.country==="PA"){
+      const site=geometry.additional_sites?.[row.id];
+      if(!site||site.territory_id!==row.id||site.country!=="PA"||site.area_ha!==row.reported_area_ha||!["Polygon","MultiPolygon"].includes(site.geometry?.type))throw new Error("Site geometry mismatch: "+row.id);
+      return {...row,reference:site.reference??null,geometry:site.geometry};
+    }
     const rec=records[row.id];
     if(!rec||rec.cooperative_id!==row.id||rec.target_ha!==row.reported_area_ha||!rec.reference)throw new Error("Geometry reference mismatch: "+row.id);
     return {...row,reference:rec.reference};
@@ -83,7 +90,7 @@ export function mount(doc=document,fetcher=fetch){
     try{
       rows=await loadMaster(fetcher);
       select.replaceChildren(new Option("Seleccionar / Select",""),...rows.map(r=>new Option(r.name,r.id)));
-      select.value=prior;select.disabled=false;show();status.textContent=rows.length+" cooperativas";
+      select.value=prior;select.disabled=false;show();status.textContent=rows.length+" territorios";
     }catch(e){rows=[];selected=null;select.replaceChildren(new Option("Sin conexión / Unavailable",""));info.textContent="";status.textContent="Maestro no disponible: "+e.message;}
   }
   select.addEventListener("change",()=>{active=null;show();});
