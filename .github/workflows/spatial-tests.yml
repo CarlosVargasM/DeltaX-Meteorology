@@ -4,6 +4,10 @@ on:
     paths:
       - meteorology.mjs
       - tests/spatial.test.mjs
+      - tests/cooperative-context.test.mjs
+      - docs/cooperative-context.mjs
+      - docs/index.html
+      - index.html
       - .github/workflows/spatial-tests.yml
   workflow_dispatch:
 permissions:
@@ -16,4 +20,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/spatial.test.mjs
+      - run: node --test tests/spatial.test.mjs tests/cooperative-context.test.mjs
