@@ -6,15 +6,14 @@ export async function loadMaster(fetcher=fetch){
   if(!response.ok)throw new Error("HTTP "+response.status);
   const rows=await response.json();
   if(!Array.isArray(rows))throw new Error("Invalid master");
-  const gr=await fetcher(GEOMETRY_URL,{cache:"no-store"});
-  if(!gr.ok)throw new Error("Geometry HTTP "+gr.status);
-  const geometry=await gr.json();
+  let geometry={};
+  try{const gr=await fetcher(GEOMETRY_URL,{cache:"no-store"});if(gr.ok)geometry=(await gr.json())??{};}catch(error){console.warn("Geometry unavailable",error)}
   const counts=new Map();
   for(const row of rows)if(typeof row?.id==="string")counts.set(row.id,(counts.get(row.id)||0)+1);
   return rows.filter(row=>typeof row?.id==="string"&&row.id.trim()&&typeof row.name==="string"&&row.name.trim()&&counts.get(row.id)===1).map(row=>{
     const rec=geometry.cooperatives?.[row.id];
     const site=geometry.additional_sites?.[row.id];
-    if(rec&&!site&&rec.cooperative_id===row.id&&rec.target_ha===row.reported_area_ha&&rec.reference)return {...row,reference:rec.reference,geometry_status:"available"};
+    if(rec&&!site&&rec.cooperative_id===row.id&&rec.reference)return {...row,reference:rec.reference,geometry_status:rec.target_ha===row.reported_area_ha?"available":"area_changed"};
     if(site&&!rec&&site.territory_id===row.id&&site.country===row.country&&site.area_ha===row.reported_area_ha&&["Polygon","MultiPolygon"].includes(site.geometry?.type))return {...row,reference:site.reference??null,geometry:site.geometry,geometry_status:"available"};
     return {...row,reference:null,geometry:null,geometry_status:"unavailable"};
   });
@@ -33,12 +32,11 @@ export function applyFields(c,fields,doc=document){
     const el=doc.querySelector(selector);
     if(!el)throw new Error("Missing application control: "+selector);
     const value=c[key];
-    if(value==null)continue;
+
     if(el.tagName==="SELECT"){
-      const option=Array.from(el.options).find(o=>[String(value),value==="SV"?"SLV":value,value==="SV"?"El Salvador":value].includes(o.value));
-      if(!option)continue;
-      el.value=option.value;
-    }else el.value=String(value);
+      const option=Array.from(el.options).find(o=>value!=null&&[String(value),({SV:"SLV",PE:"PER",DO:"DOM",PA:"PAN"})[value],({SV:"El Salvador",PE:"Perú",DO:"República Dominicana",PA:"Panamá"})[value]].includes(o.value));
+      if(!option)el.selectedIndex=-1;else el.value=option.value;
+    }else el.value=value==null?"":String(value);
     el.dispatchEvent(new Event("input",{bubbles:true}));
     el.dispatchEvent(new Event("change",{bubbles:true}));
     applied.push(selector);
@@ -74,7 +72,7 @@ export function mount(doc=document,fetcher=fetch){
       const applied=applyFields(selected,fields,doc);
       active=selected;
       globalThis.dispatchEvent(new CustomEvent("deltax:cooperative",{detail:active}));
-      status.textContent="Referencia activa: "+active.id;
+      status.textContent=active.lat==null?"Referencia no disponible: "+active.id:"Referencia activa: "+active.id;
       return applied;
     }catch(e){active=null;status.textContent=e.message;throw e;}
   }
