@@ -44,9 +44,10 @@ jobs:
           console.log(JSON.stringify({cameraAxes:'validated',countries:cartography.land.length,cities:cartography.places.length}));
           // Synthetic unit fixture checks date routing and gaps, never published as weather.
           const periods=await historicalPeriod('october',async path=>{const day=path.split('/')[1];if(day==='2026-10-02')throw Error('HTTP 404');return {country:'PA',local_date:day,hours:[{path:'rain/'+day.replaceAll('-','')+'05.json',frames:[{time:day+'T05:00:00Z',statistics:{max_mm_h:1}},{time:'2026-09-27T05:00:00Z',statistics:{max_mm_h:99}}]}]}});
-          assert.equal(periods.expected,720);assert.equal(periods.available,4);assert.equal(periods.days[1].frames,0);assert(periods.rows.every(f=>f.path.startsWith('events/'+f.time.slice(0,10)+'/')));
+          assert.equal(periods.expected,null);assert.equal(periods.available,4);assert.equal(periods.days[1].frames,0);assert(periods.rows.every(f=>f.path.startsWith('events/'+f.time.slice(0,10)+'/')));
           assert(periods.rows.every(f=>f.glmpath.includes('/lightning/')));
-          const absent=await historicalPeriod('october',async()=>{throw Error('HTTP 404')});assert.equal(absent.available,0);assert.equal(absent.expected,720);
+          const absent=await historicalPeriod('october',async()=>{throw Error('HTTP 404')});assert.equal(absent.available,0);assert.equal(absent.expected,null);
+          const declared=await historicalPeriod('october',async path=>({country:'PA',local_date:path.split('/')[1],expected_intervals:144,hours:[]}));assert.equal(declared.expected,720);assert.equal(declared.available,0);
           console.log('October period routing and explicit coverage gaps validated');
           const lm=await read('precipitation-index.json'), live=entries(lm,'live');assert(live.length>1);
           const fm=await read('forecast-index.json'), forecast=entries(fm,'forecast');assert.equal(forecast.length,209);const ff=getFrame(await read(forecast[0].path),forecast[0]);assert.equal(ff.kind,'forecast');assert.equal(ff.grid.packed.length,325);const hm=await read(EVENT+'index.json'),hist=entries(hm,'historical');
