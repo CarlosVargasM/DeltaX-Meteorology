@@ -11,7 +11,7 @@ function validGrid(g){
 }
 export function validFrame(f){
  if(!f||typeof f!=='object')return false;if(validation.has(f))return validation.get(f);
- const ok=['PA','SV','PE','DO','CL'].includes(f.country)&&typeof f.source==='string'&&f.source.length>0&&Number.isFinite(Date.parse(f.time))&&['observed_estimate','forecast'].includes(f.kind)&&f.unit==='mm/h'&&(f.grid?validGrid(f.grid):Array.isArray(f.cells)&&f.cells.length>0&&f.cells.every(c=>[c.west,c.east,c.south,c.north].every(finite)&&c.west>=-180&&c.east<=180&&c.south>=-90&&c.north<=90&&c.west<c.east&&c.south<c.north&&(c.rate===null||finite(c.rate)&&c.rate>=0)));
+ const ok=['PA','SV','PE','DO'].includes(f.country)&&typeof f.source==='string'&&f.source.length>0&&Number.isFinite(Date.parse(f.time))&&['observed_estimate','forecast'].includes(f.kind)&&f.unit==='mm/h'&&(f.grid?validGrid(f.grid):Array.isArray(f.cells)&&f.cells.length>0&&f.cells.every(c=>[c.west,c.east,c.south,c.north].every(finite)&&c.west>=-180&&c.east<=180&&c.south>=-90&&c.north<=90&&c.west<c.east&&c.south<c.north&&(c.rate===null||finite(c.rate)&&c.rate>=0)));
  validation.set(f,ok);return ok;
 }
 export function* cellsOf(f){
