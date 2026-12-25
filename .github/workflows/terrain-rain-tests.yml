@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/terrain-rain.test.mjs tests/precipitation.test.mjs tests/spatial.test.mjs
-      - run: cmp terrain-rain.mjs docs/terrain-rain.mjs && cmp index.html docs/index.html
+      - run: cmp terrain-rain.mjs docs/terrain-rain.mjs && diff <(sed "s#'./docs/#'./#g" index.html) docs/index.html
       - name: Validate actual central files and nonempty native meshes
         run: |
           node --input-type=module <<'JS'

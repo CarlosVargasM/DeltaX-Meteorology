@@ -126,7 +126,7 @@ jobs:
           const unavailableOctober=/\/events\/2026-10-0[1-5]\/index\.json$/;
           await p.route(unavailableOctober,route=>route.fulfill({status:404,headers:{'access-control-allow-origin':'*'},body:'not published'}));
           await p.locator('#historyPeriod').selectOption('october');
-          await p.waitForFunction(()=>document.querySelector('#archiveStatus').textContent.includes('0/720')&&document.querySelector('#maximum').textContent.includes('—'));
+          await p.waitForFunction(()=>document.querySelector('#archiveStatus').textContent.includes('0/—')&&document.querySelector('#maximum').textContent.includes('—'));
           assert(await p.locator('#timeline').isDisabled());assert((await p.locator('#notice').innerText()).includes('No hay observaciones'));
           await p.screenshot({path:'october-unavailable.png'});await p.unroute(unavailableOctober);
           await p.locator('#historyPeriod').selectOption('2026-09-27');

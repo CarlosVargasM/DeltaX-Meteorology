@@ -20,4 +20,4 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/precipitation.test.mjs tests/spatial.test.mjs
-      - run: cmp precipitation.mjs docs/precipitation.mjs && cmp index.html docs/index.html
+      - run: cmp precipitation.mjs docs/precipitation.mjs && diff <(sed "s#'./docs/#'./#g" index.html) docs/index.html

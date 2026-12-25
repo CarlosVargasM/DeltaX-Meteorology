@@ -22,5 +22,5 @@ jobs:
           node --input-type=module -e "import fs from 'node:fs';const s=fs.readFileSync('index.html','utf8');const m=s.match(/<script type=\x22module\x22>([\s\S]+)<\/script>/);if(!m)throw Error('No script');fs.writeFileSync('/tmp/replay-ui.mjs',m[1]);"
           node --check /tmp/replay-ui.mjs
           node --test tests/precipitation.test.mjs tests/spatial.test.mjs tests/terrain-rain.test.mjs
-          cmp index.html docs/index.html
+          diff <(sed "s#'./docs/#'./#g" index.html) docs/index.html
           cmp precipitation.mjs docs/precipitation.mjs
