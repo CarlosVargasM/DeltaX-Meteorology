@@ -16,7 +16,7 @@ export async function historicalPeriod(id,loader=read){
    try{const m=await loader(event+'index.json',{fresh:id!=='2026-09-27'});if(m.local_date!==day||m.country!=='PA')throw Error('Wrong day/country in archive');
      const a=Date.parse(day+'T05:00:00Z'),b=a+86400000;
      const frames=entries(m,'historical',event).filter(f=>Date.parse(f.time)>=a&&Date.parse(f.time)<b);
-     const cadence=Number(m.cadence_seconds??m.interval_seconds??m.frame_interval_seconds);const expected=Number.isFinite(cadence)&&cadence>0?Math.ceil(86400/cadence):null;
+     const cadence=Number(m.cadence_seconds??m.interval_seconds??m.frame_interval_seconds);const declared=m.expected_intervals;const expected=Number.isInteger(declared)&&declared>=0?declared:Number.isFinite(cadence)&&cadence>0?Math.ceil(86400/cadence):null;
      return {day,frames,error:null,checked:m.hours_checked??m.hours?.length??null,expected};
    }catch(e){return {day,frames:[],error:e.message,checked:null}}
  }));
