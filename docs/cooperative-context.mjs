@@ -1,6 +1,27 @@
 // Shared runtime adapter: never stores or duplicates master records.
 export const MASTER_URL="https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/main/engine/DeltaX-Master-Cooperatives.json";
 export const GEOMETRY_URL=MASTER_URL.replace("DeltaX-Master-Cooperatives.json","DeltaX-Master-Geometries.json");
+function geometryReference(geometry){
+  const polygons=geometry?.type==="Polygon"?[geometry.coordinates]:geometry?.type==="MultiPolygon"?geometry.coordinates:[];
+  // A scanline midpoint inside the widest available polygon interval, excluding holes.
+  let best=null;
+  for(const rings of polygons){
+    const ys=[...new Set(rings.flat().map(p=>p[1]))].sort((a,b)=>a-b);
+    for(let i=1;i<ys.length;i++){
+      const lat=(ys[i-1]+ys[i])/2, xs=[];
+      for(const ring of rings)for(let j=1;j<ring.length;j++){
+        const [x1,y1]=ring[j-1], [x2,y2]=ring[j];
+        if((y1>lat)!==(y2>lat))xs.push(x1+(lat-y1)*(x2-x1)/(y2-y1));
+      }
+      xs.sort((a,b)=>a-b);
+      for(let j=1;j<xs.length;j+=2){
+        const width=xs[j]-xs[j-1];
+        if(width>0&&(!best||width>best.width))best={lat,lon:(xs[j]+xs[j-1])/2,width};
+      }
+    }
+  }
+  return best?{lat:best.lat,lon:best.lon,source:"derived_from_master_geometry"}:null;
+}
 export async function loadMaster(fetcher=fetch){
   const response=await fetcher(MASTER_URL,{cache:"no-store"});
   if(!response.ok)throw new Error("HTTP "+response.status);
@@ -14,7 +35,7 @@ export async function loadMaster(fetcher=fetch){
     const rec=geometry.cooperatives?.[row.id];
     const site=geometry.additional_sites?.[row.id];
     if(rec&&!site&&rec.cooperative_id===row.id&&rec.reference)return {...row,reference:rec.reference,geometry_status:rec.target_ha===row.reported_area_ha?"available":"area_changed"};
-    if(site&&!rec&&site.territory_id===row.id&&site.country===row.country&&site.area_ha===row.reported_area_ha&&["Polygon","MultiPolygon"].includes(site.geometry?.type))return {...row,reference:site.reference??null,geometry:site.geometry,geometry_status:"available"};
+    if(site&&!rec&&site.territory_id===row.id&&site.country===row.country&&site.area_ha===row.reported_area_ha&&["Polygon","MultiPolygon"].includes(site.geometry?.type))return {...row,reference:site.reference??geometryReference(site.geometry),geometry:site.geometry,geometry_status:"available"};
     return {...row,reference:null,geometry:null,geometry_status:"unavailable"};
   });
 }
