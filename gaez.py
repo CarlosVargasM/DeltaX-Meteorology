@@ -13,7 +13,7 @@ def url(variable,period,model,scenario,crop,water):
 def sample(source,lon,lat):
     if not all(map(math.isfinite,(lon,lat))) or not (-180<=lon<=180 and -90<=lat<=90):raise ValueError("Invalid coordinates")
     if not source.startswith(ROOT) or not source.endswith(".tif"):raise ValueError("Official GAEZ bucket required")
-    with rasterio.Env(GDAL_HTTP_TIMEOUT="45",GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR"):
+    with rasterio.Env(GDAL_HTTP_TIMEOUT="45",GDAL_HTTP_MAX_RETRY="3",GDAL_HTTP_RETRY_DELAY="2",GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR"):
         with rasterio.open(source) as ds:
             if not ds.crs or ds.count!=1:raise ValueError("Expected georeferenced single-band raster")
             x,y=transform("EPSG:4326",ds.crs,[lon],[lat]);r,c=ds.index(x[0],y[0])
@@ -26,7 +26,7 @@ def sample(source,lon,lat):
 
 def catalog(variable,period,model,scenario):
     """Exact object names from the published GCS catalogue, no invented codes."""
-    import urllib.request,urllib.parse
+    import urllib.request,urllib.parse,urllib.error,time
     if not all(re.fullmatch(r"[A-Z0-9-]+",x) for x in [variable,period,model,scenario]):raise ValueError("Invalid catalog code")
     prefix="DATA/GAEZ-V5/MAPSET/"+variable+"/"+".".join(["GAEZ-V5",variable,period,model,scenario])+"."
     endpoint="https://storage.googleapis.com/storage/v1/b/fao-gismgr-gaez-v5-data/o"
@@ -34,7 +34,13 @@ def catalog(variable,period,model,scenario):
     while True:
         params={"prefix":prefix,"maxResults":1000}
         if page:params["pageToken"]=page
-        with urllib.request.urlopen(endpoint+"?"+urllib.parse.urlencode(params),timeout=40) as r:data=json.load(r)
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(endpoint+"?"+urllib.parse.urlencode(params),timeout=40) as r:data=json.load(r)
+                break
+            except (urllib.error.URLError, TimeoutError) as exc:
+                if attempt==3 or (isinstance(exc,urllib.error.HTTPError) and exc.code not in (408,429,500,502,503,504)):raise
+                time.sleep(2**attempt)
         for obj in data.get("items",[]):
             name=obj["name"]
             if not name.endswith(".tif"):continue
