@@ -38,7 +38,7 @@ function attentionPanel(cs,k,mode){
  const entries=[];for(const c of cs)for(const r of windowRows(c)){let s=attention(c,k,r);if(s)entries.push({c,r,...s})}
  entries.sort((a,b)=>Number(b.level==='warning')-Number(a.level==='warning')||b.r.date.localeCompare(a.r.date));
  $('dxAlert').textContent=entries.length?entries.length+' señales de revisión · '+S[entries[0].c].site+' · '+entries[0].r.date+' · '+entries[0].msg:'Sin señales destacadas según umbrales exploratorios para la variable seleccionada.';
- const box=$('signals');if(entries.length){const block=document.createElement('div');for(const a of entries.slice(0,8)){const d=document.createElement('div');d.className='dx-signal dx-'+a.level;d.textContent=S[a.c].site+' · '+a.r.date+' · '+a.msg;block.append(d)}box.prepend(block)}
+ const box=$('signals');if(entries.length){const block=document.createElement('div');for(const a of entries){const d=document.createElement('div');d.className='dx-signal dx-'+a.level;d.textContent=S[a.c].site+' · '+a.r.date+' · '+a.msg;block.append(d)}box.prepend(block)}
  if(['line','bar','area'].includes(mode)&&charts.mainchart){const option=charts.mainchart.getOption();charts.mainchart.setOption({series:option.series.map(s=>{let c=cs.find(c=>S[c].name===s.name);return c?{markPoint:{symbol:'diamond',symbolSize:13,label:{show:false},itemStyle:{color:'#ff826e'},data:entries.filter(a=>a.c===c).map(a=>({name:a.msg,coord:[a.r.date,a.r[k]],value:a.r[k]}))}}:{}})});}
  window.dxSync?.();
 }
