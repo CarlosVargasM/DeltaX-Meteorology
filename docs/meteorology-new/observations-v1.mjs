@@ -16,11 +16,12 @@ export async function historicalPeriod(id,loader=read){
    try{const m=await loader(event+'index.json',{fresh:id!=='2026-09-27'});if(m.local_date!==day||m.country!=='PA')throw Error('Wrong day/country in archive');
      const a=Date.parse(day+'T05:00:00Z'),b=a+86400000;
      const frames=entries(m,'historical',event).filter(f=>Date.parse(f.time)>=a&&Date.parse(f.time)<b);
-     return {day,frames,error:null,checked:m.hours_checked??m.hours?.length??null};
+     const cadence=Number(m.cadence_seconds??m.interval_seconds??m.frame_interval_seconds);const expected=Number.isFinite(cadence)&&cadence>0?Math.ceil(86400/cadence):null;
+     return {day,frames,error:null,checked:m.hours_checked??m.hours?.length??null,expected};
    }catch(e){return {day,frames:[],error:e.message,checked:null}}
  }));
  const rows=[...new Map(result.flatMap(r=>r.frames).map(f=>[f.time,f])).values()].sort((a,b)=>Date.parse(a.time)-Date.parse(b.time));
- return {rows,days:result.map(r=>({day:r.day,frames:r.frames.length,error:r.error,checked:r.checked})),expected:days.length*144,available:rows.length};
+ return {rows,days:result.map(r=>({day:r.day,frames:r.frames.length,error:r.error,checked:r.checked})),expected:result.every(r=>Number.isFinite(r.expected))?result.reduce((sum,r)=>sum+r.expected,0):null,available:rows.length};
 }
 export function getFrame(payload,entry){const f=Array.isArray(payload?.frames)?payload.frames.find(f=>f.time===entry.time):payload?.time===entry.time?payload:null;return validFrame(f)?f:null}
 function keyStart(key){const m=key?.match(/_s(\d{4})(\d{3})(\d{2})(\d{2})(\d{2})/);if(!m)return NaN;return Date.UTC(+m[1],0,+m[2],+m[3],+m[4],+m[5])}
