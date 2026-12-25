@@ -10,7 +10,7 @@ export function entries(m,mode,event=EVENT){
 export const OCTOBER_DATES=Object.freeze(['2026-10-01','2026-10-02','2026-10-03','2026-10-04','2026-10-05']);
 export const HISTORICAL_PERIODS=Object.freeze({'2026-09-27':['2026-09-27'],'october':OCTOBER_DATES,...Object.fromEntries(OCTOBER_DATES.map(d=>[d,[d]]))});
 export async function historicalPeriod(id,loader=read){
- const days=HISTORICAL_PERIODS[id];if(!days)throw Error('Unknown historical period');
+ const days=HISTORICAL_PERIODS[id]??(/^\d{4}-\d{2}-\d{2}$/.test(id)&&Number.isFinite(Date.parse(id))&&new Date(id).toISOString().slice(0,10)===id?[id]:null);if(!days)throw Error('Unknown historical period');
  const result=await Promise.all(days.map(async day=>{
    const event='events/'+day+'/';
    try{const m=await loader(event+'index.json',{fresh:id!=='2026-09-27'});if(m.local_date!==day||m.country!=='PA')throw Error('Wrong day/country in archive');
