@@ -11,6 +11,8 @@ on:
       - data/meteorology.json
       - docs/data/meteorology.json
   workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
 permissions:
   contents: read
 jobs:
@@ -26,10 +28,11 @@ jobs:
           node-version: '22'
       - run: python -m unittest discover -s tests -p test_observations.py -v
       - run: node --test tests/observations.test.mjs
-  # Manual only: replaces the published file with the latest real reports.
+  # Every 6 hours, or by hand: replaces the published file with the latest real reports.
   publish:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'push'
     needs: test
+    concurrency: surface-observations-${{ github.ref_name }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -48,5 +51,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/meteorology.json docs/data/meteorology.json
           git commit -m "Publish surface station observations"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
