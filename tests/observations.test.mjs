@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {validObservation,countries} from '../meteorology.mjs';
+const text=fs.readFileSync('docs/data/meteorology.json','utf8'),data=JSON.parse(text);
+test('root and docs copies are identical',()=>assert.equal(fs.readFileSync('data/meteorology.json','utf8'),text));
+test('contract arrays are present',()=>{for(const k of ['observations','radarVolumes','lightning'])assert.ok(Array.isArray(data[k]),k)});
+test('every published record is accepted by the page',()=>{assert.ok(data.observations.length);for(const o of data.observations){assert.ok(validObservation(o),JSON.stringify(o));assert.ok(Number.isFinite(o.value)&&o.variable&&o.unit,JSON.stringify(o))}});
+test('no record is later than the publication',()=>{for(const o of data.observations)assert.ok(Date.parse(o.time)<=Date.parse(data.generated_at),JSON.stringify(o))});
+test('every country has observations',()=>assert.deepEqual(countries.filter(c=>!data.observations.some(o=>o.country===c)),[]));
