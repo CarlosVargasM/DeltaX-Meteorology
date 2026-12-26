@@ -5,6 +5,8 @@ on:
       - '.github/workflows/publish-format-check.yml'
       - 'docs/index.html'
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   public-check:
     runs-on: ubuntu-24.04
