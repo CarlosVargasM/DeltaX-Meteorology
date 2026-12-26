@@ -2,7 +2,8 @@
 data/meteorology.json: objeto con observations (array), radarVolumes (array), terrain (referencia al archivo validado), lightning (array).
 Observaciones: country PA/SV/PE/DO, site, source, time ISO-8601 con zona, kind station/radar/lightning/forecast/satellite, lat, lon, variable, value, unit.
 Radar: fecha de adquisición, fuente, licencia, ubicación, elevación de barridos, reflectividad dBZ, georreferencia y calidad. No deducir barridos verticales a partir de radar 2D sin distinguir estimación.
-Rayos: posición, hora y fuente; preservar incertidumbre. Relieve: geometría canónica y DEM con resolución y datum. No publicar datos ficticios. No iniciar descargas desde el cliente. No hay archivo de observaciones publicado aún.
+Rayos: posición, hora y fuente; preservar incertidumbre. Relieve: geometría canónica y DEM con resolución y datum. No publicar datos ficticios. No iniciar descargas desde el cliente.
+Publicación: scripts/publish_observations.py escribe data/meteorology.json y su copia docs/data/meteorology.json (la que sirve la página) con el último informe de las últimas 24 h de cada estación: METAR (NOAA AWC) de PA, SV, PE y DO, y SYNOP manual de IMHPA (WIS2, CC0). Se actualiza ejecutando a mano el flujo «Surface observations»; no hay tarea programada, por lo que siempre se muestra la hora real de cada informe. No se publican: la colección automática imhpa_synop (su hora se comporta como hora local de Panamá aunque dice UTC), los informes con fecha futura, ni la precipitación SYNOP (llega sin periodo). radarVolumes queda vacío porque no hay volumen numérico público; los destellos GLM están en data/meteorology/live-glm del archivo central.
 
 ## Precipitación continua
 Fuente central exclusivamente: DeltaX-EarthEngine, rama shared-satellite-archive, data/meteorology/precipitation.json.

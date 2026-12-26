@@ -17,6 +17,7 @@ Precipitación georreferenciada animada en mm/h, representación visual 3D, desc
 - meteorology.mjs y docs/meteorology.mjs: validación de datos y distancia geodésica.
 - precipitation.mjs y docs/precipitation.mjs: visualización animada de tasas originales, datos faltantes diferenciados de cero, distancia y rumbo a lluvia, pronóstico separado de estimación observada.
 - data/README.md: contrato de datos reales.
+- scripts/publish_observations.py: publica en data/meteorology.json y docs/data/meteorology.json las observaciones reales de estaciones (METAR e IMHPA).
 - Forecast anterior se conserva en legacy-forecast-20261216; sus funciones se integraron en ClimateIntelligence.
 
 Estado: interfaz de precipitación continua implementada para consumo de campos publicados en el archivo central; aún no hay campos numéricos publicados. No se requiere radar volumétrico para avanzar. No se presentan simulaciones ficticias. No se activan descargas ni trabajos programados. La app nativa, RA geoespacial y 3D operacional completo requieren implementación y validación adicionales.
