@@ -1,4 +1,6 @@
 // Shared runtime adapter: never stores or duplicates master records.
+// Canonical copy: DeltaX-MRV/shared/cooperative-context.mjs. The consumers keep an identical file
+// (python shared/sync_adapter.py --check). Change it there first, then synchronise.
 export const MASTER_URL="https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/main/engine/DeltaX-Master-Cooperatives.json";
 export const GEOMETRY_URL=MASTER_URL.replace("DeltaX-Master-Cooperatives.json","DeltaX-Master-Geometries.json");
 function geometryReference(geometry){
@@ -22,6 +24,8 @@ function geometryReference(geometry){
   }
   return best?{lat:best.lat,lon:best.lon,source:"derived_from_master_geometry"}:null;
 }
+
+const COUNTRY={SV:["SLV","El Salvador"],PE:["PER","Perú"],DO:["DOM","República Dominicana"],PA:["PAN","Panamá"]};
 export async function loadMaster(fetcher=fetch){
   const response=await fetcher(MASTER_URL,{cache:"no-store"});
   if(!response.ok)throw new Error("HTTP "+response.status);
@@ -44,7 +48,7 @@ export function context(row){
   const p=row.reference;
   const valid=Number.isFinite(p?.lat)&&Number.isFinite(p?.lon)&&Math.abs(p.lat)<=90&&Math.abs(p.lon)<=180;
   return Object.freeze({id:row.id,name:row.name,country:row.country,location:row.location,area:row.reported_area_ha,
-    lat:valid?p.lat:null,lon:valid?p.lon:null,label:row.id+" / "+row.name,source:MASTER_URL,geometry_status:row.geometry_status});
+    lat:valid?p.lat:null,lon:valid?p.lon:null,label:row.id+" / "+row.name,reference_source:valid?p.source??"master_reference":null,source:MASTER_URL,geometry_status:row.geometry_status});
 }
 export function applyFields(c,fields,doc=document){
   if(!c)return [];
@@ -53,9 +57,9 @@ export function applyFields(c,fields,doc=document){
     const el=doc.querySelector(selector);
     if(!el)throw new Error("Missing application control: "+selector);
     const value=c[key];
-
+    // A missing value clears the control, so the previous territory never stays behind.
     if(el.tagName==="SELECT"){
-      const option=Array.from(el.options).find(o=>value!=null&&[String(value),({SV:"SLV",PE:"PER",DO:"DOM",PA:"PAN"})[value],({SV:"El Salvador",PE:"Perú",DO:"República Dominicana",PA:"Panamá"})[value]].includes(o.value));
+      const option=Array.from(el.options).find(o=>value!=null&&[String(value),...(COUNTRY[value]??[])].includes(o.value));
       if(!option)el.selectedIndex=-1;else el.value=option.value;
     }else el.value=value==null?"":String(value);
     el.dispatchEvent(new Event("input",{bubbles:true}));
@@ -69,9 +73,9 @@ export function mount(doc=document,fetcher=fetch){
   if(!anchor)return;
   const fields=JSON.parse(anchor.dataset.dxCooperative||"{}");
   const make=(tag,text)=>{const e=doc.createElement(tag);if(text)e.textContent=text;return e;};
-  const label=make("label","Cooperativa / Cooperative ");
+  const label=make("label","Cooperativa o sitio / Cooperative or site ");
   const select=make("select");select.id="dx-master-select";select.disabled=true;
-  select.setAttribute("aria-label","Cooperativa / Cooperative");
+  select.setAttribute("aria-label","Cooperativa o sitio / Cooperative or site");
   const status=make("span");status.id="dx-master-status";status.setAttribute("role","status");
   const apply=make("button","Usar referencia / Use reference");apply.type="button";apply.id="dx-master-apply";apply.disabled=true;
   const refresh=make("button","Actualizar / Refresh");refresh.type="button";refresh.id="dx-master-refresh";
@@ -83,6 +87,8 @@ export function mount(doc=document,fetcher=fetch){
   anchor.append(label,apply,refresh,status,info,hint);
   let rows=[],selected=null,active=null;
   globalThis.DeltaXCooperative={current:()=>active,select:async(id)=>{select.value=id;show();return use();}};
+  // Consumers receive null when the active territory stops being valid.
+  function clear(){if(active){active=null;globalThis.dispatchEvent(new CustomEvent("deltax:cooperative",{detail:null}));}}
   function show(){
     selected=context(rows.find(r=>r.id===select.value));apply.disabled=!selected;
     info.textContent=selected?[selected.label,selected.location,selected.area==null?null:selected.area+" hectáreas / hectares",selected.lat==null?"Referencia no disponible":selected.lat+", "+selected.lon].filter(v=>v!=null).join(" · "):"";
@@ -93,20 +99,23 @@ export function mount(doc=document,fetcher=fetch){
       const applied=applyFields(selected,fields,doc);
       active=selected;
       globalThis.dispatchEvent(new CustomEvent("deltax:cooperative",{detail:active}));
-      status.textContent=active.lat==null?"Referencia no disponible: "+active.id:"Referencia activa: "+active.id;
+      status.textContent=active.lat==null?"Territorio activo sin coordenada de referencia: "+active.id:"Referencia activa: "+active.id;
+      if(active.geometry_status==="area_changed")status.textContent+=" · la superficie del maestro cambió después de su geometría";
       return applied;
     }catch(e){active=null;status.textContent=e.message;throw e;}
   }
   async function reload(){
-    const prior=select.value||new URLSearchParams(location.search).get("cooperative")||"";
-    select.disabled=true;apply.disabled=true;status.textContent="Cargando maestro…";active=null;
+    const query=new URLSearchParams(location.search),prior=select.value||query.get("cooperative")||query.get("territory")||"";
+    select.disabled=true;apply.disabled=true;status.textContent="Cargando maestro…";clear();
     try{
       rows=await loadMaster(fetcher);
       select.replaceChildren(new Option("Seleccionar / Select",""),...rows.map(r=>new Option(r.name,r.id)));
-      select.value=prior;select.disabled=false;show();status.textContent=rows.length+" territorios";
+      select.value=prior;select.disabled=false;show();
+      const sites=rows.filter(r=>r.entity_type==="monitoring_site").length;
+      status.textContent=(rows.length-sites)+" cooperativas"+(sites?" · "+sites+" sitios de monitoreo":"")+(rows.some(r=>r.geometry_status!=="unavailable")?"":" · geometrías no disponibles");
     }catch(e){rows=[];selected=null;select.replaceChildren(new Option("Sin conexión / Unavailable",""));info.textContent="";status.textContent="Maestro no disponible: "+e.message;}
   }
-  select.addEventListener("change",()=>{active=null;show();});
+  select.addEventListener("change",()=>{clear();show();});
   apply.addEventListener("click",()=>{try{use()}catch{}});
   refresh.addEventListener("click",reload);
   return reload();
