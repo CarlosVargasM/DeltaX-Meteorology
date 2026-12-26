@@ -20,7 +20,7 @@ Precipitación georreferenciada animada en mm/h, representación visual 3D, desc
 - scripts/publish_observations.py: publica en data/meteorology.json y docs/data/meteorology.json las observaciones reales de estaciones (METAR e IMHPA).
 - Forecast anterior se conserva en legacy-forecast-20261216; sus funciones se integraron en ClimateIntelligence.
 
-Estado: interfaz de precipitación continua implementada para consumo de campos publicados en el archivo central; aún no hay campos numéricos publicados. No se requiere radar volumétrico para avanzar. No se presentan simulaciones ficticias. No se activan descargas ni trabajos programados. La app nativa, RA geoespacial y 3D operacional completo requieren implementación y validación adicionales.
+Estado: interfaz de precipitación continua implementada para consumo de campos publicados en el archivo central; aún no hay campos numéricos publicados. No se requiere radar volumétrico para avanzar. No se presentan simulaciones ficticias. El único trabajo programado de este repositorio renueva cada 6 horas las observaciones de estaciones (autorizado por el propietario el 26-12-2026); no se activan descargas satelitales. La app nativa, RA geoespacial y 3D operacional completo requieren implementación y validación adicionales.
 
 - terrain-rain.mjs: malla WebGL interactiva a partir de muestras nativas GLO30 del archivo central para los tres parques de Panamá; altura a escala real y color de lluvia en sus celdas NOAA originales. No se infiere estructura vertical de tormenta ni se confunde el DEM de 30 m con resolución pluviométrica de ~2,2 km. No se crean triángulos cruzando huecos de datos.
 
