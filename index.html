@@ -15,7 +15,120 @@ progress{accent-color:var(--dx-focus)}
 body{background:#101c20}header,body>nav{background:#1a2d31;border-bottom:1px solid #3c5556}header strong{color:#cfe6d4;letter-spacing:.05em}main>section:not(#stormpanel){background:linear-gradient(135deg,#17292b,#122025);border:1px solid #344d50;border-radius:15px;min-width:0;margin:10px 12px;padding:12px 16px}#stormpanel{border-bottom:1px solid #45675d;background:#101d22}#storm3d,#terrain3d,#precipmap{border-radius:11px}#stormpanel h2{color:#eef9ef}.rainrow .value{font-size:clamp(22px,3.5vw,34px);letter-spacing:-.04em;color:#f0f5e8}.rainlegend{border-radius:10px}.terrain-readout,.rainmeta{line-height:1.55}button[aria-pressed=true]{background:#385449;border-color:#99b6a1} @media(max-width:600px){main>section:not(#stormpanel){margin:7px;padding:10px}}
 }
 </style>
-<script defer src="https://carlosvargasm.github.io/DeltaX-PeopleOps/design-system/tour.js?v=1" data-dx-tour="#stormpanel|main>section:has(#precipmap)|main>section:has(#terrain3d)|main>section:has(#observations)" data-dx-seconds="7"></script></head><body><header><strong>DELTAX / METEOROLOGY</strong><span id="subtitle">RADAR / LIGHTNING / AR</span><button id="lang">EN</button><a href="https://carlosvargasm.github.io/DeltaX-ClimateIntelligence/hazard-screening.html?project=Meteorology&amp;method=verification" style="color:#9ed9ff;white-space:normal" title="Cribado compartido con evidencia numérica">CLIMATESET / CODE FOR EARTH</a></header><nav id="countries" aria-label="País"></nav><div data-dx-cooperative="{}"></div><main><section><h2 id="head1"></h2><div id="observations" class="scroll"></div></section><section class="wide"><h2 id="head2"></h2><div class="rainrow"><div><div class="value" id="radar">—</div><small id="radarnote"></small></div><div><div id="rainnear" class="value">—</div><small id="rainnearlabel"></small></div></div><canvas id="precipmap" width="1200" height="600" role="img" aria-label="Precipitación georreferenciada"></canvas><div class="raincontrols"><button id="rainobs" type="button"></button><button id="rainreplay" type="button"></button><button id="rainfc" type="button"></button><button id="rainplay" type="button"></button><input id="raintime" type="range" min="0" max="0" value="0" aria-label="Tiempo"></div><div class="rainlegend"></div><div class="rainrow"><small>0 mm/h</small><small id="rainmax">—</small></div><div id="rainmeta" class="rainmeta muted" role="status"></div></section><section class="wide" id="stormpanel"><h2 id="stormhead"></h2><div class="storm-toolbar"><div class="value" id="stormmax">—</div><button type="button" id="stormorbit"></button><button type="button" id="stormtop"></button></div><canvas id="storm3d" tabindex="0" role="img" aria-label="Perspectiva interactiva de precipitación y destellos georreferenciados"></canvas><div class="rainlegend"></div><div class="rainrow"><small>0 mm/h</small><small id="stormscale">—</small></div><div class="storm-legend"><span id="stormrainkey"></span><span id="stormflashkey"></span><span id="stormmissingkey"></span></div><div id="stormmeta" class="terrain-readout" role="status"></div><small id="stormnote"></small></section><section><h2 id="head3"></h2><div class="value" id="lightning">—</div><small id="lightnote"></small></section><section class="wide"><h2 id="head4"></h2><div class="terrain-tools" id="terrainButtons"></div><canvas id="terrain3d" tabindex="0" aria-label="Relieve tridimensional con lluvia georreferenciada"></canvas><div class="terrain-readout" id="terrainRain"></div><details><summary id="terrainDetails"></summary><div class="value" id="terrain">—</div><div id="terrainSites"></div><small id="terrnote"></small></details></section><section class="wide"><h2 id="head5"></h2><div id="sites"></div><button id="locate" type="button"></button><button id="camera" type="button"></button><button id="compass" type="button"></button><div id="arview" hidden><video id="arvideo" playsinline muted></video><div id="armarkers"></div><div id="aroverlay"></div><button id="arclose" type="button" aria-label="Cerrar cámara / Close camera">×</button><div id="arcompasspanel"><canvas id="stormcompass" width="960" height="115" aria-label="Brújula de lluvia y destellos, rumbo relativo"></canvas><div id="arcompassnote"></div></div></div><div id="distances" class="scroll"></div><small id="locstatus" role="status"></small><small id="arnote"></small></section></main><footer><a href="https://www.imhpa.gob.pa/es/">IMHPA</a><a href="https://sensored.imhpa.gob.pa/">WIS2</a><a href="https://www.star.nesdis.noaa.gov/smcd/emb/ff/SCaMPR.php">NOAA / ENTERPRISE RAIN RATE</a><a href="https://meteoar.com.ar/">REFERENCE / METEOAR</a><span class="muted" id="status" role="status"></span></footer><script type="module">let lang='es', country='';const $=id=>document.getElementById(id);$('arclose').onclick=()=>{$('camera').click()}; const tr=(es,en)=>lang==='es'?es:en;const labels={SV:['El Salvador','El Salvador'],PE:['Perú','Peru'],DO:['República Dominicana','Dominican Republic'],PA:['Panamá','Panama']};const fmt=x=>typeof x==='number'&&Number.isFinite(x)?x.toLocaleString(lang==='es'?'es':'en',{maximumFractionDigits:2}):'—';function nav(order){$('countries').replaceChildren();for(const k of order){let b=document.createElement('button');b.textContent=labels[k]?.[lang==='es'?0:1]??k;b.setAttribute('aria-pressed',String(k===country));b.onclick=()=>{observer=null;country=k;stopRain();replay=false;replayGeneration++;replayBusy=false;rainSelection=null;render()};$('countries').append(b)}}$('lang').onclick=()=>{lang=lang==='es'?'en':'es';stormLastDem=null;document.documentElement.lang=lang;$('lang').textContent=lang==='es'?'EN':'ES';render()};function table(headers,rows){const t=document.createElement('table'),thead=t.createTHead(),h=thead.insertRow();for(const v of headers){const c=document.createElement('th');c.textContent=v;h.append(c)}const tb=t.createTBody();for(const row of rows){const r=tb.insertRow();for(const v of row)r.insertCell().textContent=v}return t}function set(id,es,en){$(id).textContent=tr(es,en)}async function read(path){try{const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}catch(e){return null}}import {validObservation,nearbyObservations,bearingDeg,relativeBearing,spatialVector,spatialAngles,projectCamera} from './meteorology.mjs';import {PRECIPITATION_URL,framesFor,stats,nearestRain,seriesBounds,drawRain,rainColor,cellsOf} from './precipitation.mjs';
+<script defer src="https://carlosvargasm.github.io/DeltaX-PeopleOps/design-system/tour.js?v=1" data-dx-tour="#stormpanel|main>section:has(#precipmap)|main>section:has(#terrain3d)|main>section:has(#observations)" data-dx-seconds="7"></script>
+<style id="deltax-innovatech-daylight-v1">
+
+@font-face{font-family:Play;src:url('https://carlosvargasm.github.io/DeltaX-PeopleOps/design-system/fonts/Play-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Play;src:url('https://carlosvargasm.github.io/DeltaX-PeopleOps/design-system/fonts/Play-Bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+
+/* DeltaX Innovatech daylight — palette and typography from DeltaX DemoDay Innovatech 2026 V3; spatial composition inspired by the supplied motion reference.
+   UI only. Data, map layers, units, thresholds and model logic are unchanged. */
+@media screen {
+:root {
+  color-scheme:light;
+  --dx-forest:#304A2F; --dx-ink:#121210; --dx-ivory:#FFFFFF; --dx-beige:#F8F6EF;
+  --dx-green:#6F8F5E; --dx-sage:#A4B59D; --dx-wash:#E5EBDF; --dx-gold:#F8CB5B; --dx-gold-ink:#745018; --dx-blue:#669DC6; --dx-coral:#E56C63;
+  --dx-line:#B8C8B9; --dx-muted:#585852; --dx-soft:#F8F6EF; --dx-focus:#94691E; --dx-radius:18px;
+  --bg:var(--dx-wash); --paper:var(--dx-ivory); --card:var(--dx-ivory); --panel:var(--dx-ivory);
+  --ink:var(--dx-ink); --head:var(--dx-forest); --line:var(--dx-line); --border:var(--dx-line);
+  --muted:var(--dx-muted); --accent:var(--dx-gold-ink); --yellow:var(--dx-gold-ink); --link:var(--dx-forest);
+  background:var(--dx-wash);color:var(--dx-ink);font-family:Arial,Helvetica,sans-serif;
+}
+html { color-scheme:light; }
+body:not(.dx-exhibit-mode) { color:var(--dx-ink);background:var(--dx-wash);font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.45; }
+body:not(.dx-exhibit-mode) :is(header, .mast) {
+  background:var(--dx-ivory);color:var(--dx-forest); border-color:var(--dx-line);
+  box-shadow:0 3px 14px #304A2F12; gap:12px; padding:12px 18px;
+}
+body:not(.dx-exhibit-mode) header :is(b,strong,h1,.brand,.logo,.dx-title,.terminal-title) {color:var(--dx-forest);font:700 clamp(17px,1.5vw,23px)/1.2 Play,Arial,Helvetica,sans-serif;letter-spacing:-.025em;}
+body:not(.dx-exhibit-mode) header :is(span,small,#subtitle,#status,.tagline) { color:var(--dx-muted); }
+body:not(.dx-exhibit-mode) header a {color:var(--dx-forest)!important;text-decoration-thickness:1px;text-underline-offset:3px;}
+body:not(.dx-exhibit-mode) :is(nav,footer) {background:var(--dx-soft);color:var(--dx-ink);border-color:var(--dx-line);}
+body:not(.dx-exhibit-mode) :is(main>section:not(.stage):not([data-dx-cooperative]),.grid>section,.workspace>section,.panels>section,.panel,.request,main>form) {
+  background:var(--dx-ivory);color:var(--dx-ink);border:1px solid var(--dx-line);border-radius:18px;
+  box-shadow:0 8px 22px #304A2F14;min-width:0;
+}
+body:not(.dx-exhibit-mode) :is(h1,h2,h3) {font-family:Play,Arial,Helvetica,sans-serif;color:var(--dx-ink);letter-spacing:-.02em;}
+body:not(.dx-exhibit-mode) :is(main>section:not([data-dx-cooperative]),.grid>section,.workspace>section,.panels>section,.panel)>h2 {
+  color:var(--dx-forest);background:var(--dx-ivory);border-color:var(--dx-line);
+  font:700 17px/1.25 Play,Arial,Helvetica,sans-serif;letter-spacing:-.018em;padding:12px 14px;flex-shrink:0;
+}
+body:not(.dx-exhibit-mode) :is(small,.muted,.note,.hint,.summary,.source-panel,.record-meta,#scope,#focus,#status,#summary,#context,#source,#sources,#cell,.rainmeta,.terrain-readout,.terminal-status) {
+  color:var(--dx-muted);
+}
+body:not(.dx-exhibit-mode) :is(p,label,figcaption,legend,.barlabel) {color:var(--dx-ink);font-family:Arial,Helvetica,sans-serif;}
+body:not(.dx-exhibit-mode) :is(a,summary) {color:var(--dx-forest);}
+body:not(.dx-exhibit-mode) :is(button,select,input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea) {
+  color:var(--dx-forest);background:var(--dx-ivory);border:1px solid #A1B5A3;border-radius:10px;font-family:Arial,Helvetica,sans-serif;
+}
+body:not(.dx-exhibit-mode) :is(button,.command-strip button,.dx-strip button,.nav-actions button) {min-height:30px;font-size:12px;font-weight:600;line-height:1.25;padding:6px 10px;}
+body:not(.dx-exhibit-mode) :is(button:not(:disabled):hover,.command-strip button:hover,.nav-actions button:hover) {background:#E9EFE4;color:var(--dx-forest);border-color:#678B71;}
+body:not(.dx-exhibit-mode) :is(button.active,button.chosen,button[aria-pressed=true],button[aria-selected=true],button.selected,.command-strip button.chosen,.dx-strip button.chosen) {
+  color:#302615;background:var(--dx-gold);border-color:#9D7935;box-shadow:0 2px 5px #74501815;
+}
+body:not(.dx-exhibit-mode) :is(button.primary,.primary,#send,#compare,#translate) {background:var(--dx-forest);color:var(--dx-ivory);border-color:var(--dx-forest);}
+body:not(.dx-exhibit-mode) :is(button.primary,.primary,#send,#compare,#translate):hover {background:#245B49;color:var(--dx-ivory);}
+body:not(.dx-exhibit-mode) :is(button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible){outline:2px solid var(--dx-focus);outline-offset:2px;}
+body:not(.dx-exhibit-mode) :is(#tiles>div,#tiles>.tile,.metric,.stat,.cards>div,.value-card) {
+  padding:13px 15px;background:var(--dx-ivory);color:var(--dx-ink);border:1px solid var(--dx-line);border-radius:15px;
+  box-shadow:0 5px 15px #304A2F0F;border-top:3px solid #86A288;
+}
+body:not(.dx-exhibit-mode) :is(#tiles strong,.tile strong,.metric strong,.metric b,.stat strong,.value) {
+  color:var(--dx-forest);font-size:clamp(23px,2.5vw,34px);font-family:Play,Arial,Helvetica,sans-serif;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.025em;line-height:1.12;
+}
+body:not(.dx-exhibit-mode) table {color:var(--dx-ink);font-family:Arial,Helvetica,sans-serif;font-size:13px;font-variant-numeric:tabular-nums;}
+body:not(.dx-exhibit-mode) :is(th,td) {padding:8px 10px;border-color:#D5DFD2;font-size:13px;color:var(--dx-ink);}
+body:not(.dx-exhibit-mode) th {background:#E9EFE4;color:var(--dx-forest);font-weight:700;}
+body:not(.dx-exhibit-mode) :is(tbody tr:nth-child(even),tr:nth-child(even)) {background:#F4F6F0;}
+body:not(.dx-exhibit-mode) tbody tr:hover {background:#EEF3E8;}
+body:not(.dx-exhibit-mode) :is(tr.selected,tr.selected td,tr.best td){background:#DFEBDD;color:var(--dx-forest);}
+body:not(.dx-exhibit-mode) :is(.track,.bar-track) {background:#DEE7D8;border-radius:9px;overflow:hidden;}
+body:not(.dx-exhibit-mode) :is(.positive,.good,.dx-positive) {color:#1C6344!important;}
+body:not(.dx-exhibit-mode) :is(.negative,.bad,.error,.dx-critical,.dx-warning) {color:#922E23!important;}
+body:not(.dx-exhibit-mode) :is(.watch,.review,.dx-watch) {color:#745018!important;}
+body:not(.dx-exhibit-mode) :is(.warning,.notice,#scopeNote,#sv05Scope) {background:#FFF5D9;color:#594017;border-color:#BD9145;border-radius:10px;}
+body:not(.dx-exhibit-mode) :is(.signal,.sig,.dx-signal,.source-panel,#focusSummary,.dx-alertline,.links a,.refs a,.details) {background:#EEF3E9;color:var(--dx-ink);border-color:#B5C6B4;}
+body:not(.dx-exhibit-mode) :is(.signal b,.sig b,.dx-signal b,.nav-caption,summary,output) {color:var(--dx-forest);}
+body:not(.dx-exhibit-mode) :is(.dx-critical,.dx-warning).signal,body:not(.dx-exhibit-mode) :is(.dx-critical,.dx-warning).dx-signal,body:not(.dx-exhibit-mode) td:is(.dx-critical,.dx-warning) {background:#FBE5E1!important;color:#922E23!important;}
+body:not(.dx-exhibit-mode) :is(.dx-watch).signal,body:not(.dx-exhibit-mode) .dx-watch.dx-signal,body:not(.dx-exhibit-mode) td.dx-watch {background:#FFF1CA!important;color:#745018!important;}
+body:not(.dx-exhibit-mode) .signal.dx-positive,body:not(.dx-exhibit-mode) .dx-signal.dx-positive,body:not(.dx-exhibit-mode) td.dx-positive{background:#E4F3E5!important;color:#1C6344!important;}
+body:not(.dx-exhibit-mode) :is(#map,.leaflet-container) {background:#E3E9DC;color:#2F3734;border-radius:13px;}
+body:not(.dx-exhibit-mode) .leaflet-container a {color:#304A2F;}
+body:not(.dx-exhibit-mode) :is(#legend,.legend,#mapLegend) {color:var(--dx-ink);font-size:12px;}
+body:not(.dx-exhibit-mode) :is(pre,.evidence-note,.evidence-row) {background:#F1F4ED;color:var(--dx-ink);border-color:var(--dx-line);}
+body:not(.dx-exhibit-mode) #dx-tour-launch {color:var(--dx-forest);background:var(--dx-ivory);border-color:#779682;font:700 12px Arial,Helvetica,sans-serif;}
+body:not(.dx-exhibit-mode) #dx-tour-hud {background:#FFFFFFF5;color:var(--dx-forest);border-color:#819A82;box-shadow:0 10px 34px #304A2F33;}
+body:not(.dx-exhibit-mode) #dx-tour-name {color:var(--dx-forest);}
+body:not(.dx-exhibit-mode) #dx-tour-counter {color:var(--dx-muted);}
+body:not(.dx-exhibit-mode) #dx-tour-hud button {background:var(--dx-soft);color:var(--dx-forest);border-color:#A1B5A3;}
+body:not(.dx-exhibit-mode).dx-tour-playing .dx-tour-candidate:not(.dx-tour-focus) {opacity:.72;}
+body:not(.dx-exhibit-mode).dx-tour-playing .dx-tour-focus {outline:3px solid #A67C31;outline-offset:3px;box-shadow:0 0 0 6px #F8CB5B44,0 10px 28px #304A2F20;}
+progress,input[type=range],input[type=checkbox],input[type=radio]{accent-color:#527E5C;}
+@media(max-width:700px) {
+  body:not(.dx-exhibit-mode) :is(header,.mast){padding:10px 12px;gap:8px;flex-wrap:wrap}
+  body:not(.dx-exhibit-mode) :is(th,td){padding:7px 8px;font-size:12px}
+  body:not(.dx-exhibit-mode) :is(main>section,.grid>section,.panel)>h2{font-size:15px;padding:10px}
+  body:not(.dx-exhibit-mode) :is(#tiles strong,.tile strong,.metric strong,.metric b,.stat strong,.value){font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){body:not(.dx-exhibit-mode) .dx-tour-candidate{transition:none!important;}}
+}
+
+@media screen{
+body:not(.dx-exhibit-mode) :is(.intro,.welcome) p:not(.muted){font-family:Georgia,'Times New Roman',serif;line-height:1.5}
+body:not(.dx-exhibit-mode) :is(.dx-warning,.dx-critical){border-left-color:var(--dx-coral)}
+body:not(.dx-exhibit-mode) .dx-watch{border-left-color:var(--dx-gold)}
+body:not(.dx-exhibit-mode) .dx-positive{border-left-color:var(--dx-green)}
+body:not(.dx-exhibit-mode) :is(.brand span,.brand b,.logo span.x){color:var(--dx-green)}
+body:not(.dx-exhibit-mode) :is(header .nav-caption,.nav-caption,.command-strip,.dx-strip){color:var(--dx-ink)}
+body:not(.dx-exhibit-mode) :is(header .brand,header .logo){text-decoration:none}
+}
+
+@media screen {
+body:not(.dx-exhibit-mode) main{max-width:1560px;margin:auto}body:not(.dx-exhibit-mode) main>section:not(#stormpanel),body:not(.dx-exhibit-mode) #stormpanel{background:#FFFFFF;color:#121210;border:1px solid #B8C8B9;border-radius:18px;margin:10px 12px;padding:12px 16px}body:not(.dx-exhibit-mode) #stormpanel h2{color:#121210}body:not(.dx-exhibit-mode) .rainrow .value{color:#304A2F;font-family:Play,Arial,sans-serif}body:not(.dx-exhibit-mode) #stormpanel .storm-toolbar button{background:#F8F6EF;color:#304A2F}body:not(.dx-exhibit-mode) :is(.rainlegend,.storm-legend,.terrain-readout){color:#121210}body:not(.dx-exhibit-mode) #arview :is(p,small,.note,#arcompassnote){color:#FFFFFF}
+}
+
+</style>
+</head><body><header><strong>DELTAX / METEOROLOGY</strong><span id="subtitle">RADAR / LIGHTNING / AR</span><button id="lang">EN</button><a href="https://carlosvargasm.github.io/DeltaX-ClimateIntelligence/hazard-screening.html?project=Meteorology&amp;method=verification" style="color:#9ed9ff;white-space:normal" title="Cribado compartido con evidencia numérica">CLIMATESET / CODE FOR EARTH</a></header><nav id="countries" aria-label="País"></nav><div data-dx-cooperative="{}"></div><main><section><h2 id="head1"></h2><div id="observations" class="scroll"></div></section><section class="wide"><h2 id="head2"></h2><div class="rainrow"><div><div class="value" id="radar">—</div><small id="radarnote"></small></div><div><div id="rainnear" class="value">—</div><small id="rainnearlabel"></small></div></div><canvas id="precipmap" width="1200" height="600" role="img" aria-label="Precipitación georreferenciada"></canvas><div class="raincontrols"><button id="rainobs" type="button"></button><button id="rainreplay" type="button"></button><button id="rainfc" type="button"></button><button id="rainplay" type="button"></button><input id="raintime" type="range" min="0" max="0" value="0" aria-label="Tiempo"></div><div class="rainlegend"></div><div class="rainrow"><small>0 mm/h</small><small id="rainmax">—</small></div><div id="rainmeta" class="rainmeta muted" role="status"></div></section><section class="wide" id="stormpanel"><h2 id="stormhead"></h2><div class="storm-toolbar"><div class="value" id="stormmax">—</div><button type="button" id="stormorbit"></button><button type="button" id="stormtop"></button></div><canvas id="storm3d" tabindex="0" role="img" aria-label="Perspectiva interactiva de precipitación y destellos georreferenciados"></canvas><div class="rainlegend"></div><div class="rainrow"><small>0 mm/h</small><small id="stormscale">—</small></div><div class="storm-legend"><span id="stormrainkey"></span><span id="stormflashkey"></span><span id="stormmissingkey"></span></div><div id="stormmeta" class="terrain-readout" role="status"></div><small id="stormnote"></small></section><section><h2 id="head3"></h2><div class="value" id="lightning">—</div><small id="lightnote"></small></section><section class="wide"><h2 id="head4"></h2><div class="terrain-tools" id="terrainButtons"></div><canvas id="terrain3d" tabindex="0" aria-label="Relieve tridimensional con lluvia georreferenciada"></canvas><div class="terrain-readout" id="terrainRain"></div><details><summary id="terrainDetails"></summary><div class="value" id="terrain">—</div><div id="terrainSites"></div><small id="terrnote"></small></details></section><section class="wide"><h2 id="head5"></h2><div id="sites"></div><button id="locate" type="button"></button><button id="camera" type="button"></button><button id="compass" type="button"></button><div id="arview" hidden><video id="arvideo" playsinline muted></video><div id="armarkers"></div><div id="aroverlay"></div><button id="arclose" type="button" aria-label="Cerrar cámara / Close camera">×</button><div id="arcompasspanel"><canvas id="stormcompass" width="960" height="115" aria-label="Brújula de lluvia y destellos, rumbo relativo"></canvas><div id="arcompassnote"></div></div></div><div id="distances" class="scroll"></div><small id="locstatus" role="status"></small><small id="arnote"></small></section></main><footer><a href="https://www.imhpa.gob.pa/es/">IMHPA</a><a href="https://sensored.imhpa.gob.pa/">WIS2</a><a href="https://www.star.nesdis.noaa.gov/smcd/emb/ff/SCaMPR.php">NOAA / ENTERPRISE RAIN RATE</a><a href="https://meteoar.com.ar/">REFERENCE / METEOAR</a><span class="muted" id="status" role="status"></span></footer><script type="module">let lang='es', country='';const $=id=>document.getElementById(id);$('arclose').onclick=()=>{$('camera').click()}; const tr=(es,en)=>lang==='es'?es:en;const labels={SV:['El Salvador','El Salvador'],PE:['Perú','Peru'],DO:['República Dominicana','Dominican Republic'],PA:['Panamá','Panama']};const fmt=x=>typeof x==='number'&&Number.isFinite(x)?x.toLocaleString(lang==='es'?'es':'en',{maximumFractionDigits:2}):'—';function nav(order){$('countries').replaceChildren();for(const k of order){let b=document.createElement('button');b.textContent=labels[k]?.[lang==='es'?0:1]??k;b.setAttribute('aria-pressed',String(k===country));b.onclick=()=>{observer=null;country=k;stopRain();replay=false;replayGeneration++;replayBusy=false;rainSelection=null;render()};$('countries').append(b)}}$('lang').onclick=()=>{lang=lang==='es'?'en':'es';stormLastDem=null;document.documentElement.lang=lang;$('lang').textContent=lang==='es'?'EN':'ES';render()};function table(headers,rows){const t=document.createElement('table'),thead=t.createTHead(),h=thead.insertRow();for(const v of headers){const c=document.createElement('th');c.textContent=v;h.append(c)}const tb=t.createTBody();for(const row of rows){const r=tb.insertRow();for(const v of row)r.insertCell().textContent=v}return t}function set(id,es,en){$(id).textContent=tr(es,en)}async function read(path){try{const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}catch(e){return null}}import {validObservation,nearbyObservations,bearingDeg,relativeBearing,spatialVector,spatialAngles,projectCamera} from './meteorology.mjs';import {PRECIPITATION_URL,framesFor,stats,nearestRain,seriesBounds,drawRain,rainColor,cellsOf} from './precipitation.mjs';
 import * as TerrainModule from './terrain-rain.mjs?v=b3b8780439b7';
 const {TerrainRainView,SoftwareTerrainRainView,meshTerrain,terrainPoints}=TerrainModule;
 import * as StormModule from './storm-perspective-v1.mjs?v=map20261217';
