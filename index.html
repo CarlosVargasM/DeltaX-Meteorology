@@ -66,6 +66,8 @@ body:not(.dx-exhibit-mode) :is(button:not(:disabled):hover,.command-strip button
 body:not(.dx-exhibit-mode) :is(button.active,button.chosen,button[aria-pressed=true],button[aria-selected=true],button.selected,.command-strip button.chosen,.dx-strip button.chosen) {
   color:#302615;background:var(--dx-gold);border-color:#9D7935;box-shadow:0 2px 5px #74501815;
 }
+/* Make the selected filter visibly distinct from an unselected control. */
+body:not(.dx-exhibit-mode) button:is([aria-pressed=true],[aria-selected=true],[aria-checked=true],.active,.chosen,.selected){background:#F8CB5B!important;color:#302615!important;border-color:#9D7935!important;}
 body:not(.dx-exhibit-mode) :is(button.primary,.primary,#send,#compare,#translate) {background:var(--dx-forest);color:var(--dx-ivory);border-color:var(--dx-forest);}
 body:not(.dx-exhibit-mode) :is(button.primary,.primary,#send,#compare,#translate):hover {background:#245B49;color:var(--dx-ivory);}
 body:not(.dx-exhibit-mode) :is(button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible){outline:2px solid var(--dx-focus);outline-offset:2px;}
