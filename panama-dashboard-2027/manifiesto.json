@@ -23,8 +23,8 @@
   },
   {
    "archivo": "datos/estacion_pnm.json",
-   "bytes": 87746,
-   "sha256": "ccf15ec26f4a8ed8631e8794a91dc1e5a01ea84dd5c7b811eb8be6cb064bb8e9"
+   "bytes": 87702,
+   "sha256": "277e5797eb49b93f5d7e33db833e0455d6e0455767c81e48df680fabdeeec803"
   },
   {
    "archivo": "datos/lluvia_gpm.json",
@@ -48,8 +48,8 @@
   },
   {
    "archivo": "programas/pnm_medido.py",
-   "bytes": 5982,
-   "sha256": "f14d1fa372c271e112f4be09e82936e1da240adc7ec517e1504bf081224cf4a9"
+   "bytes": 6061,
+   "sha256": "a7aaa42d3f9877ce5d702e48c75adb547a1aaca6229f185d0184658b9433cb80"
   }
  ]
 }
