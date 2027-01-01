@@ -4,7 +4,8 @@ Cada archivo se descarga del commit que fija catalogo.json y se compara con su S
   python leer.py lista
   python leer.py indice SV-07 NDVI            filas mes, valor: DeltaX-AI models/forecasting/run.py
   python leer.py serie SV-07 PRECTOTCORR      arreglo de números: DeltaX-Meteorology timesfm_forecast.py
-  python leer.py rio SV-05 2026-09-01 2026-11-29   filas date, flow_m3_s, rain_mm: DeltaX-NaturalResources streamflow_qc.py y trihydra_adapter.py
+  python leer.py rio SV-05 2026-06-01 2026-08-29   filas date, flow_m3_s, rain_mm: DeltaX-NaturalResources streamflow_qc.py y trihydra_adapter.py
+  python leer.py conectividad fija            deltax.connectivity.v1, el formato de DeltaX-SocialImpact
   python leer.py pesca SV                     CSV: DeltaX-FinancialIntelligence docs/terminal/csv.mjs
   python leer.py archivo <repositorio> <ruta> el archivo original, comprobado"""
 import csv,gzip,hashlib,io,json,sys
@@ -45,7 +46,7 @@ def pesca(pais):
 def viento():
     """Simulación, no observación. candidate_id es la clave de la parcela en el maestro de DeltaX-MRV."""
     return list(csv.DictReader(io.StringIO(archivo('DeltaX-EarthEngine','datos/viento_san_carlos_dos.csv').decode())))
-def conectividad(): return datos('DeltaX-SocialImpact','consumo/conectividad.json')
+def conectividad(red='movil'): return datos('DeltaX-SocialImpact',f'consumo/conectividad_{red}.json')   # movil o fija
 def especies(territorio): return [r for r in csv.DictReader(io.StringIO(archivo('DeltaX-NatureIntelligence','consumo/especies.csv').decode())) if r['territorio']==territorio]
 def proyeccion(territorio):
     p=datos('DeltaX-AI','datos/vigor_parques.json' if territorio.startswith('PA') else 'datos/vigor_84.json'); return p['f'].get(territorio)

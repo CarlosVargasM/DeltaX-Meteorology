@@ -2,7 +2,7 @@
  "esquema": "deltax.catalogo-tablero/1",
  "fecha": "2027-01-01",
  "commits": {
-  "DeltaX-MRV": "d5e188e013eeea8d38652599ba2e687460d0bc04",
+  "DeltaX-MRV": "ec8e0ce9b1582e708c8603a72412caf409333dc2",
   "DeltaX-EarthEngine": "42b2a3484cad2e817594f2e08574eaa712b18f92",
   "DeltaX-Meteorology": "397f1bb2d306330cce79eaaf8a4fcb3f01f428bc",
   "DeltaX-NaturalResources": "19d0d5184ecd925607f9ed38e50f96c3a8ffc2a7",
@@ -18,7 +18,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 406945,
    "sha256": "27f37997b6625ffc4d039bd77c2328bbe4fe0505cf5bc0d453226638b458c931",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/absorcion_diaria.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/absorcion_diaria.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -27,7 +27,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 678,
    "sha256": "ae030f5c918f8862a22f3e5a96b58ab0bb4f6203cf6ecf838d9b632bf6937829",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/teselas_s2.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/teselas_s2.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -36,7 +36,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 68531,
    "sha256": "48b958497a287a278d6f09bf838daace33bcaa40f2f9f299360c9573ba980f2e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/evi_revision.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/evi_revision.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -45,7 +45,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 7838,
    "sha256": "c7a5f96a98cb7cb12341679009755cf68892418f4283a9993d20bc74469386d5",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/evi_alcance.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/evi_alcance.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -54,7 +54,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 9823,
    "sha256": "8cca850d7ad880e63442b44a94fd88698347822bfb2b256c4e7c2b7a91adc994",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/evi_efecto.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/evi_efecto.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -63,7 +63,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 45063,
    "sha256": "aea07946c5a5ba90f8ea62f0c4a3f2a3c7524902ed932da9bf13025245aec624",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/evi_revision.csv",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/evi_revision.csv",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -72,7 +72,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 56272,
    "sha256": "28021bcda7481748ebea608ea0da77c74e9900e09064d82eb4e014e6176498da",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/evi_observaciones_fuera_de_rango.csv",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/evi_observaciones_fuera_de_rango.csv",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -81,7 +81,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 365579,
    "sha256": "962f397253ee8c05cd5a723f019ff5dcc362a9c1905a43c40d50e584735f2440",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/evi_revision_pixeles.csv",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/evi_revision_pixeles.csv",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -90,7 +90,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 15469,
    "sha256": "0804fa3ab4d85193be3d424c9cc3014874707aee378475c5323e7898a7b3850e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/evi_revision.md",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/evi_revision.md",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -99,7 +99,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 4360,
    "sha256": "0bffeabb2a5374f947fe4ce782e66837872b215bd43a1e02f3fff05e2a1b0e86",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/integridad_historica.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/integridad_historica.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -108,7 +108,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 14946,
    "sha256": "5d21d0a2b1a415b0df226d15c134aaa42a75aa597d50f75c60af23b1903fc1d6",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/integridad_fuente.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/integridad_fuente.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -117,7 +117,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 412173,
    "sha256": "d7a32b5f1c337df2dfa37ae30b88d67a3c5f6159a6c28a545f9459331f4b5373",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/integridad_historica_archivos.csv",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/integridad_historica_archivos.csv",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -126,7 +126,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 40204,
    "sha256": "fcb0235a4b1ee84968c20d4e29720dbe24c173e3938a68d0bfb67d46d58a5693",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/PA-ANCON-01.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/PA-ANCON-01.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -135,7 +135,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 9616,
    "sha256": "13f276e72d8abfa1283746c9c6b321edd552b7812fff628b885be8d69e33eaeb",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/PA-BIOMUSEO-01.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/PA-BIOMUSEO-01.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -144,7 +144,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 103762,
    "sha256": "7c259e97a715b2141ca41e3a563a87d785e14b9e842438d0eb16af67099d5716",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/PA-PNM-01.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/PA-PNM-01.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -153,7 +153,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 109774,
    "sha256": "882b361565dd2d2e4d14ce770ab922689183b46a0a1cd0d7b0ef82713a426d7d",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-01.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-01.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -162,7 +162,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 168469,
    "sha256": "4df10cf067def32fce68263001467791c3147b937e60a6c8a8c765437422efc1",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-02.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-02.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -171,7 +171,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 427210,
    "sha256": "f95ba0fdcd1898dfb33b518acf44b3c78502ffe020a48cae44b1cabd802dd440",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-03.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-03.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -180,7 +180,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 319839,
    "sha256": "3a2768e6b3cdf78d7202eb257822d6bec9a8a7c6e399f537baf65b1495edcf7e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-04.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-04.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -189,7 +189,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1021219,
    "sha256": "d9f863dd13b858b94bd078039a9a4e288528a8effd7d662c545b04c82bbc9782",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-05.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-05.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -198,7 +198,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 161873,
    "sha256": "4595241f6fcc693f2b7f49575ae98cde51f6f9722f3784c4d703183a4a29a41e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-06.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-06.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -207,7 +207,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 4277,
    "sha256": "280a4f313b292197b5b12670dcef5a0b83551a311294e79401279b32c1a1078e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-07.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-07.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -216,7 +216,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 376418,
    "sha256": "9b581f3f1c3fa66e6ffe9d222e2f01c9d5a82d649ef5f4d500e2b8c7f8aee5f6",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-08.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-08.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -225,7 +225,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 47565,
    "sha256": "a090455686a09ae133f24e2875ab5a4446e0daf8a686463f94e915b61ba1a1b2",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-09.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-09.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -234,7 +234,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 54524,
    "sha256": "1d30f99524fb1ebe7928b021c46b975ecc927535c9ae86445cd4143622120205",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-10.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-10.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -243,7 +243,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 78473,
    "sha256": "ac42e6ac48828fb58cdb8d7297e2ec06b097570082de314d6a4662dc3ffa859b",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-11.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-11.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -252,7 +252,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 18061,
    "sha256": "530e47bdd2b3c41ae5d2840e14db896775e81e62ba5ee641e805c80472fc166f",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-12.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-12.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -261,7 +261,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 11751,
    "sha256": "1b589cea7bb52809cfb74e061d4be8131ae5311ac3edd47f7a12d4f3ea670ed6",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-13.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-13.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -270,7 +270,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 69223,
    "sha256": "ddf397688dab7a728b346792be17cf023016f2041a89c86c977b3e4d7a5fed81",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-14.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-14.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -279,7 +279,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 332865,
    "sha256": "c8cf90e1e577faa28ebb6737c1db30e06eb4d12c4cf86470482f4c42222429fa",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-15.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-15.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -288,7 +288,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 31335,
    "sha256": "d5a0311fcb82ba82637724aa96401dbf87462a5b931cbba4b557d1d70b0213f5",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-16.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-16.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -297,7 +297,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 56380,
    "sha256": "2d46f5ea8f750a318aa13abc9b9050cdffb72b789d08e2e60feca6cca6bc45cf",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-17.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-17.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -306,7 +306,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 211205,
    "sha256": "8de2dfc92d1954922d3b21a96b25e162c7a37a79bff1c96a169389cd908137b0",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-18.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-18.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -315,7 +315,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 34089,
    "sha256": "f6b0c47c5e6e2f308566d345094c7d60c327d84b92ae22ee6f5daa5c52330ba5",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-19.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-19.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -324,7 +324,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 25944,
    "sha256": "9beffe69ebe9d0d762544d04e216a11b7aee3537c2535dcce066a5e76cc33f58",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-20.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-20.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -333,7 +333,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 20174,
    "sha256": "3edb0f8a4c4690c38e9654dc320f5588ed79e9dc5a7d530968933f886632b074",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-21.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-21.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -342,7 +342,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2922,
    "sha256": "28ca386f5db071cc8a4e19370c529a02f44d5338dbb79fbe0e751f1ab2686571",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-22.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-22.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -351,7 +351,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 42958,
    "sha256": "fa6bf124cb3b277f25ea2c350689b0c614d2702ae1a4492c901dc2ffd86da953",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-23.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-23.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -360,7 +360,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 8319,
    "sha256": "e1b8d04c2e7db80d06c01258df8dbc1578c0512703e04042bcc4c836d9438a83",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-24.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-24.npz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -369,7 +369,16 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2004,
    "sha256": "6cfba479e5330c324935f8bfda98900b30762fc808d38c6f9e6be074b74af4dc",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/pixeles_10m/SV-25.npz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/SV-25.npz",
+   "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
+  },
+  {
+   "repositorio": "DeltaX-MRV",
+   "ruta": "datos/pixeles_10m/indice.json",
+   "rama": "panama-historia-satelital-2020-2026",
+   "bytes": 2510,
+   "sha256": "94c8b359b8c344d2c4ae8eeaeadff554c5ffc144ae80b9511e534ea60e7c3330",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/pixeles_10m/indice.json",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -378,7 +387,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1840114,
    "sha256": "e90eb9e0600bcbd58a5d015d5f0fbf43d3617c2ca96a0758e6346e8db00b9bc8",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/imagenes_por_fecha.csv",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/imagenes_por_fecha.csv",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -387,7 +396,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 6198931,
    "sha256": "7ee0eb7a3a5023aaa5b73fc93c1f18fa8b313546b869a34bc916295300398a8c",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/celdas_historicas.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/celdas_historicas.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -396,7 +405,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2790,
    "sha256": "eb1b0cc404f12b720cb59a9e9987fc4081b7fd9644dd0574c5f75f26cd685e54",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/estados_de_dato.md",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/estados_de_dato.md",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -405,7 +414,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 702482,
    "sha256": "a0998a2e977c6480ca4a513dd6edd9cf6756c6339c48f9db26d9d5886c1e55b1",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_PA-ANCON-01.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_PA-ANCON-01.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -414,7 +423,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 91107,
    "sha256": "f0966db92f2701d851366da5ae960a471bec793013118ebdd961d9dda95ce681",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_PA-BIOMUSEO-01.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_PA-BIOMUSEO-01.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -423,7 +432,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1592457,
    "sha256": "5e780825e11235791af101c850c4fa8d6a0d9b9a302c617bb4e4429ccd9aca84",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_PA-PNM-01.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_PA-PNM-01.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -432,7 +441,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 3261239,
    "sha256": "de6a4b32ecce665557005f49cf9b6050a5d50b541e62fd40b5c8237c8340fb79",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-01.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-01.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -441,7 +450,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 4703132,
    "sha256": "3e810e6870d100b0413bcdfca5cc430d608b84d0dd36092c361b675f242d7024",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-02.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-02.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -450,7 +459,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1552558,
    "sha256": "d6fcaa675aa7f296ec11583c5c365998c84d4f3e47b1c44cd50406fd279bc2be",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2020.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2020.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -459,7 +468,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1636032,
    "sha256": "0f0b2eba7f35aee39a2095c0a53ac1d913985c143647e5c6ceae07acce0e685c",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2021.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2021.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -468,7 +477,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1516884,
    "sha256": "10373ea5589da297e5ecb78537eea3a559261330c955029440b4c8714289fc30",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2022.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2022.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -477,7 +486,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1540811,
    "sha256": "cc5e18dc4b1101d0d31b965d03e2c885063332f76eb21c40764b7e65fd5c1228",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2023.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2023.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -486,7 +495,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1501763,
    "sha256": "9884355d4105604bc9eeaf84b7cf10dba570882f5caeed725cbf260803f52a49",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2024.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2024.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -495,7 +504,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1848444,
    "sha256": "9ddeaed30eb460521bbd5258c199ebe87e51b826e6b8a696a451685a68acd79f",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2025.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2025.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -504,7 +513,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2030661,
    "sha256": "c9cf70a38bf64983f6568d81f4806df27b2d1853f280b77f3033309df2647d0b",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2026.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-03_2026.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -513,7 +522,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1109889,
    "sha256": "730213c33e87a414eb9fed1db8c93f7102206bb9245feeb6b714be8ece20c826",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2020.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2020.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -522,7 +531,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1151047,
    "sha256": "8737c22001a2320374cd7c5f6a0afc8c17a0d91202f0b9dc699c25a67cbdf2af",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2021.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2021.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -531,7 +540,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1083538,
    "sha256": "1b9706d95db9bbccf935f9d9341ee5b5d6f463a9a6b47d072d7df49d2f270281",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2022.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2022.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -540,7 +549,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1189602,
    "sha256": "3b134ebc257701a3d849e2b23aba8aecc053ad714f1c58e25f3e8a0be994d94c",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2023.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2023.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -549,7 +558,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1046789,
    "sha256": "a20c145af298857fba3fef8140670b1506e4a3ce845f664479212b11d6c1c6c2",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2024.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2024.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -558,7 +567,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1386345,
    "sha256": "c8c03330e9a9d6e5fb7f70ac80c9346a004ad2dcf252321a637a3fc268a51da0",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2025.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2025.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -567,7 +576,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1473618,
    "sha256": "156bc6e2041bb28afdbedee8d947f94051e497d4d5d2acfa9bc377f04272a6a5",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2026.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-04_2026.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -576,7 +585,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2044030,
    "sha256": "51d8cd2b8d725c0cc1bc9ab4a4c20e7c99cb1cfc5921aa0b51272f9d9c62f20c",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2020.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2020.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -585,7 +594,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2046550,
    "sha256": "54e667cbf79c6401c8d3e4b8e41ca64da4827e4998d2d7b848537e45a1b2dd67",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2021.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2021.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -594,7 +603,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1913523,
    "sha256": "f5160d6dc566369696b014c5e245029e88b7a5f26ac81a4d1928f8d38040c838",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2022.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2022.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -603,7 +612,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2091985,
    "sha256": "a9d5ab1080d6d50720e304b911e39f340d9847c5f63a4df8a03487d1e17a346b",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2023.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2023.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -612,7 +621,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2017527,
    "sha256": "6939f61ac01fc52d24cd95c8c352ab4bf86d03d7a4f9f6ef9d1f187bc75e2e56",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2024.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2024.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -621,7 +630,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2451937,
    "sha256": "b64c087b453c9ec12431889a6e59955c4c9ed701bd9e58ddfca076443e026893",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2025.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2025.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -630,7 +639,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 2424998,
    "sha256": "d353a71e07939771681514e4b80fd6b677a36abab940d844787864e826393d06",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2026.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-05_2026.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -639,7 +648,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 3532439,
    "sha256": "f6976f338b1d04ab42c102fc41e7a6e970486b0fb22d42f9a5de299d703041e7",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-06.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-06.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -648,7 +657,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 91199,
    "sha256": "517b81ab483620a839249db211cca7544397219e18c773a57fec47ed8b3df634",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-07.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-07.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -657,7 +666,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 878093,
    "sha256": "26c19966b0cd51bd65d4103ef64924db77504f5eefa7c2d61fedadbdbb2325d0",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2020.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2020.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -666,7 +675,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 909837,
    "sha256": "4c19367ef8645281dec71c3edf8655ae64781185258cffea6b6001974ff5d42c",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2021.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2021.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -675,7 +684,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 816318,
    "sha256": "5aa2036f7e2709a337c51274c1ed4f3c53fa0fd1b498a815436c7bd057e6e8d3",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2022.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2022.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -684,7 +693,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 908415,
    "sha256": "d1ea82765639c51b6ad506870a1479a1e48688fa71b2c30e5dfeefcbbaa6381e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2023.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2023.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -693,7 +702,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 880911,
    "sha256": "d9a75014421321a97a4c6b5a15abb4ec71ce937aeea24d6ecd299a6c1351fa18",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2024.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2024.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -702,7 +711,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1068231,
    "sha256": "f525e099eebd72d45ae55824e90e499e47d255f87d6137f24fd7c5a6b4b7d28d",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2025.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2025.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -711,7 +720,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1079799,
    "sha256": "cede74c33a2d57f52dc0a73bb85210221f65b92929e78bd9b7ba298a8c6f8467",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2026.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-08_2026.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -720,7 +729,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 730002,
    "sha256": "57c6ab107f0cdc67ac9b5147095a546e38946dd19fa7a64d0b1b8bed13d4056f",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-09.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-09.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -729,7 +738,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 842922,
    "sha256": "40416facd6df2d7c31b3e484397f27d31aa46de86a6e5a8f48c66349a22acb2f",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-10.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-10.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -738,7 +747,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1191701,
    "sha256": "838621f64aa48c17fe293df8da2099331e17f335bfd94c24519171e67ccf3112",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-11.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-11.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -747,7 +756,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 273452,
    "sha256": "8b6116ed7dd374cf03c43d91b538e9e81872f42d8481b6750ad19eccf896d111",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-12.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-12.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -756,7 +765,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 184003,
    "sha256": "a35ed6df16882dc5c2fdcb617b8f474bc8a40a075e92e193dd5f640a3cab9869",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-13.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-13.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -765,7 +774,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1042330,
    "sha256": "c304ab03de7f5fac9bfde421ea469db3c53814e90b8a59ecab11199485ed918e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-14.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-14.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -774,7 +783,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1204193,
    "sha256": "fc99c46d7ad64acab239b59ba80652929e74e3f2245411e3c5dedc0412ebea90",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2020.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2020.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -783,7 +792,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1279084,
    "sha256": "3f1fd9e85c1d567e6a78d516d97b65cc2c34e0e31fef0c2f874aab9cad53988a",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2021.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2021.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -792,7 +801,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1171964,
    "sha256": "2f37414cd29d6454d54a4382cc2a520335d82759d7947d689d7a8e748d0fbaa9",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2022.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2022.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -801,7 +810,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1252859,
    "sha256": "93c02e420d4d35808e176a502c55d7de142961f76a364fe77797554fb3923040",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2023.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2023.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -810,7 +819,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1183900,
    "sha256": "dbd32a97c49d3269462b0a6fb2de9647474705e0590e387cd1003e8b258d81b0",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2024.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2024.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -819,7 +828,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1419109,
    "sha256": "b009db8347295c8d289c99a01427ad66040df7253dd5df7a54b9fe2a0deea412",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2025.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2025.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -828,7 +837,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1564386,
    "sha256": "147a03f0af986ba1f1308330ea7955eefcb791d3fa99211805ce5dc1207907dc",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2026.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-15_2026.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -837,7 +846,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 515246,
    "sha256": "6b6f628327f606e895f4ac6238a30fb4a1bbbfff20e0bdf120bd1e96d08fb495",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-16.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-16.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -846,7 +855,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1232709,
    "sha256": "70f84f5cc29f68f1e830301c2ff2285255cef42d6aa8b93003b393ff8025f9fe",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-17.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-17.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -855,7 +864,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 1935007,
    "sha256": "38e52248fc2ff132492eb8e6729d51a769ef622251c1c1fb416bd2bd83faf197",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-18.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-18.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -864,7 +873,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 511283,
    "sha256": "c99b128beb08a3141971a064ed67dfb2d8fccc85a690ba6dbc9ccf0a86a421f7",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-19.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-19.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -873,7 +882,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 134688,
    "sha256": "3c0dc3f1e01f71301b81c6b5f8e4064ed7b5bc19ef2975a9e448a6faf62587d7",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-20.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-20.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -882,7 +891,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 298840,
    "sha256": "cd9aead842f87c11ddd2c902184441b042c8a6983aebef04bdd2976511840515",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-21.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-21.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -891,7 +900,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 45081,
    "sha256": "eb8893fec52263f789416adb0b4f02d4671d487441dc86709ec3cfe4c2ea93ac",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-22.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-22.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -900,7 +909,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 398273,
    "sha256": "5aad62663192205713b726cadcef5ec07357ec89c0d9964bef83494203e871a5",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-23.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-23.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -909,7 +918,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 140419,
    "sha256": "1d8ad67df8885fc0ae5573d0de97bec1bc7aaccb8ee8f29edf2417b44274d217",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-24.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-24.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -918,7 +927,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 27288,
    "sha256": "8978e2598afed448de87c74fab671d0c5b8f0fee3e42461a137a90a6c001f049",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-25.csv.gz",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/datos/por_imagen/celdas_por_imagen_SV-25.csv.gz",
    "lo_lee": "El tablero, con modelos/desde_github.py del paquete"
   },
   {
@@ -927,7 +936,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 96275,
    "sha256": "2613d6128ad5c020dbc03046c86519dfc9d96ee8caa131d62c2d4761fee6ad17",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/PA-ANCON-01.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/PA-ANCON-01.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -936,7 +945,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 85399,
    "sha256": "ce37700749adec59e057cd769ff1c12c9f064bc83611b20e5f718830e9741056",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/PA-BIOMUSEO-01.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/PA-BIOMUSEO-01.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -945,7 +954,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 113780,
    "sha256": "0b5cbdb6e7ec26e8834260de7f018f14d0b4fc1c85c76d8d61c934ab13389d48",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/PA-PNM-01.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/PA-PNM-01.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -954,7 +963,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 189668,
    "sha256": "b45471244fca4cf18351e06891c53df074e845275b6270f57f21f0412c81f756",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-01.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-01.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -963,7 +972,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 216689,
    "sha256": "63d283733234ddb0ba341730655bdb64de9d0be00dad2836c4970fb3b15ed838",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-02.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-02.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -972,7 +981,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 353573,
    "sha256": "ac523b5ad3b727c59e526a460284caed2b79f4cceb94006f1073d025f716243b",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-03.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-03.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -981,7 +990,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 324127,
    "sha256": "031b56bd21041a9ba1acc35ac8bc61cd16651a83b79fbbd995ea4402338ab8a9",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-04.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-04.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -990,7 +999,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 591292,
    "sha256": "a7c37998f30ac813aad6a6b79d212a13b893bd573632a634c8f19aabd9049cd0",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-05.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-05.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -999,7 +1008,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 186413,
    "sha256": "7e0d6704fdb2eec594ebdd141170918ab94d028124c314736fb96276ece3f6bb",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-06.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-06.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1008,7 +1017,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 86372,
    "sha256": "c8d8892537ab1be08ab8efb2d42d61d6b75ac92485e3e18ba8f8d7ae5e0448a7",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-07.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-07.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1017,7 +1026,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 312277,
    "sha256": "541f2668980a43fbf6835132bd459858dfd24a0e581160bf2e953591e4076743",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-08.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-08.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1026,7 +1035,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 135885,
    "sha256": "9aabc4f640e9ef211ee5f082cec9c3756fda4d8a016dda535a447c99dd491a6f",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-09.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-09.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1035,7 +1044,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 117654,
    "sha256": "48aeeb8553cb97b0bc081ff2ff290d6f133025c1fadc3ca23a0a7c011cb510ed",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-10.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-10.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1044,7 +1053,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 132901,
    "sha256": "253d6e753d647cb8fe183715b23e59f8937354e50e560c927e80318ca090649e",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-11.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-11.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1053,7 +1062,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 100245,
    "sha256": "3036fd946c72cf42ec77a4f04ba01c28068aa9ea48295c725093a25c71e80ce2",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-12.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-12.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1062,7 +1071,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 88108,
    "sha256": "a47a74f846a55c7604e79987c68b840cd898942d7cab53cea039e25a2c4ad404",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-13.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-13.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1071,7 +1080,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 126888,
    "sha256": "22220e781422bc477f93b006ca576bc7c2a330c85fbc00146fe5e2d85a36f017",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-14.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-14.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1080,7 +1089,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 289965,
    "sha256": "6dcf7bf3918ca22ec4f2f93de7d9c43e31e1df42e9d9867b5082450acb8016d5",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-15.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-15.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1089,7 +1098,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 101597,
    "sha256": "1d1cf50de8406312f691c6d9205520140ae13f6bce78e979c88e7979c8d80cb9",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-16.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-16.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1098,7 +1107,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 114646,
    "sha256": "e36229c6263777bda3c67d2b2a9935566cca804555e93c1f1cb83a8aa5e70166",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-17.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-17.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1107,7 +1116,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 174429,
    "sha256": "0f6e89d1a5ee22720dc89562b9a233907575953db705123ff35d85c4dab52407",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-18.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-18.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1116,7 +1125,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 101542,
    "sha256": "efb378b84e858ca5967b8ad24dd2e13059c5ee007a4eea1d3f5dc2a7aeca7cad",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-19.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-19.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1125,7 +1134,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 87759,
    "sha256": "ccdb2b94abd9710bc8f7f41230022b4539d4abd3838fa998a9746253ddd41c81",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-20.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-20.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1134,7 +1143,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 93443,
    "sha256": "c79199ce2a2b31f14a46dfbb3af3337bd99b4a887e1b67f03c4e6ad0d1e7ebdc",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-21.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-21.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1143,7 +1152,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 84667,
    "sha256": "09ddba6c73a12d80a605ece5b56fda36af014b384a611229de7236b60143d8ed",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-22.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-22.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1152,7 +1161,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 102547,
    "sha256": "ee0596090804671158ac02dbfc306ef1f2cd578b09bb8fa5b44f8ded263e441f",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-23.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-23.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1161,7 +1170,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 87010,
    "sha256": "bba1263c29791b975db6133617cf333cc20395d9d44bb1d422dbbf86f25f35f5",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-24.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-24.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1170,7 +1179,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 83343,
    "sha256": "c2c26d54fa1787eb27789ffcada3a67fdb29dc63a8f8fae1c3dcc8b76d84d165",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/history/SV-25.json",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/history/SV-25.json",
    "lo_lee": "DeltaX-MRV shared/history.mjs, loadHistory y monthSeries"
   },
   {
@@ -1179,7 +1188,7 @@
    "rama": "panama-historia-satelital-2020-2026",
    "bytes": 731526,
    "sha256": "a8c470f25813058a6091c790dcd4bdce65d036a94c94c8b10ffb1f944bb0ba27",
-   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/d5e188e013eeea8d38652599ba2e687460d0bc04/panama-dashboard-2027/consumo/indices_mensuales.csv",
+   "url": "https://raw.githubusercontent.com/CarlosVargasM/DeltaX-MRV/ec8e0ce9b1582e708c8603a72412caf409333dc2/panama-dashboard-2027/consumo/indices_mensuales.csv",
    "lo_lee": "DeltaX-AI integrations/series_sources.py y models/forecasting/run.py"
   },
   {
