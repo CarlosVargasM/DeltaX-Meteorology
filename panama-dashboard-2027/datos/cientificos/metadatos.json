@@ -1,0 +1,37 @@
+{
+ "esquema": "deltax.tabla-cientifica.v1",
+ "fecha": "2027-01-01",
+ "tablas": {
+  "umbrales_clima.csv": {
+   "titulo": "Valores de clima que se superan una vez al año (_1) y una vez cada dos años (_2)",
+   "tipo": "estimación",
+   "filas": 28,
+   "fuente": "Lluvia: satélite IMERG, 10 km, 2020 a septiembre de 2026. Calor, racha seca y modelo_dia: NASA POWER, 50 km, 2020 a 2026",
+   "periodo": "2020 a 2026",
+   "columnas_y_unidades": {
+    "territorio": "código del maestro",
+    "lluvia_dia_1": "mm, satélite IMERG",
+    "lluvia_dia_2": "mm, satélite IMERG",
+    "modelo_dia_1": "mm, NASA POWER; suele dar más en El Salvador",
+    "modelo_dia_2": "mm, NASA POWER; suele dar más en El Salvador",
+    "lluvia_3dias_1": "mm",
+    "lluvia_3dias_2": "mm",
+    "calor_1": "°C, máxima del día",
+    "calor_2": "°C, máxima del día",
+    "racha_seca_1": "días seguidos con menos de 1 mm",
+    "racha_seca_2": "días seguidos con menos de 1 mm"
+   },
+   "control_de_calidad": "Dos registros comparados, no coinciden; propuestas sin aprobar",
+   "notas": null,
+   "licencia": "NASA, datos abiertos con cita",
+   "programa": "brechas_calculo.py",
+   "actualizacion": "Anual",
+   "la_pueden_leer": [
+    "DeltaX-ClimateIntelligence",
+    "DeltaX-AI"
+   ],
+   "bytes": 1675,
+   "sha256": "c1188a33d41736ce523eae230505adec69f698d80efb3211e5d03e3a2858a32b"
+  }
+ }
+}
