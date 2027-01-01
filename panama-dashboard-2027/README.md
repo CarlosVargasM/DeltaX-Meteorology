@@ -6,11 +6,15 @@ Nueve variables en celdas de unos 50 kilómetros y lluvia en celdas de unos 10, 
 
 Resultados del tablero DeltaX para Panamá 2027. Son archivos nuevos: no cambian maestros, motores, SQL, workflows ni configuración. Los programas citan rutas del paquete del tablero. `consumo/` dice qué motor lee cada archivo. Condiciones de uso: `LICENCIA-DATOS.md`.
 
+**Clima proyectado a 2100.** Temperatura y lluvia por territorio en cinco modelos climáticos, de FAO GAEZ v5. Es una proyección.
+
 | Archivo | Bytes | SHA-256 |
 |---|---:|---|
-| LICENCIA-DATOS.md | 336 | `9c4792c7b05a3ec9d24525d51c20b2828ff2e3733eb72b9a6d226a22504b092b` |
+| LICENCIA-DATOS.md | 450 | `b3e40e319dc5ce4a4e496a29879be04d01c10a7f22e5759cbbaef258a7c4c19a` |
 | consumo/README.md | 501 | `40af26ccb7793351ef5d10cb607c5dc086cf9476368f580cf2bb6a4ac872131d` |
 | datos/clima_diario.json | 1.003.348 | `11c3b7619369c1e469824ebd663b75a01524f5821ae6afaa9fb4c00c2c1ee850` |
+| datos/clima_futuro.json | 30.077 | `f900f0a416bc3de26eef7053ea8d46bdda21f70d749e82841edb835b2af4beb6` |
 | datos/lluvia_gpm.json | 184.569 | `a5788004e623206bb805e0d7b7ca815fade178f9ae19e335f0c95f63042d8b68` |
 | programas/clima_diario.py | 1.801 | `3150191ac72d9dfc9b26791b20a06e4971202cb7339151557a5f734017d1e8ca` |
+| programas/clima_futuro.py | 2.066 | `f64f97dac000b41ee4364a080578989d763f0d451d4a0965c441756ba10e86ca` |
 | programas/lluvia_gpm.py | 1.708 | `e43a2f9c509b18ee32c4d00be6f35348386644a6c16e150dbfcea8e82f38e037` |
