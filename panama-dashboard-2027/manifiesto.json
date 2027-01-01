@@ -3,8 +3,8 @@
  "archivos": [
   {
    "archivo": "LICENCIA-DATOS.md",
-   "bytes": 450,
-   "sha256": "b3e40e319dc5ce4a4e496a29879be04d01c10a7f22e5759cbbaef258a7c4c19a"
+   "bytes": 549,
+   "sha256": "9c3c5744845b2ccb962db1c503a4fa571b61a53be9cc98dc6d3f5f2d2c782e72"
   },
   {
    "archivo": "consumo/README.md",
@@ -20,6 +20,11 @@
    "archivo": "datos/clima_futuro.json",
    "bytes": 30077,
    "sha256": "f900f0a416bc3de26eef7053ea8d46bdda21f70d749e82841edb835b2af4beb6"
+  },
+  {
+   "archivo": "datos/estacion_pnm.json",
+   "bytes": 87746,
+   "sha256": "ccf15ec26f4a8ed8631e8794a91dc1e5a01ea84dd5c7b811eb8be6cb064bb8e9"
   },
   {
    "archivo": "datos/lluvia_gpm.json",
@@ -40,6 +45,11 @@
    "archivo": "programas/lluvia_gpm.py",
    "bytes": 1708,
    "sha256": "e43a2f9c509b18ee32c4d00be6f35348386644a6c16e150dbfcea8e82f38e037"
+  },
+  {
+   "archivo": "programas/pnm_medido.py",
+   "bytes": 5982,
+   "sha256": "f14d1fa372c271e112f4be09e82936e1da240adc7ec517e1504bf081224cf4a9"
   }
  ]
 }
