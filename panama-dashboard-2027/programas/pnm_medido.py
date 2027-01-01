@@ -1,6 +1,6 @@
 """Mediciones de la grúa del Parque Natural Metropolitano y copas con especie en una hectárea. Smithsonian Tropical Research Institute y ForestGEO, CC BY 4.0.
 Uso: pnm_medido.py <carpeta con ws.zip, ra.zip, at.zip, rh.zip, wd.zip y copas25.gpkg> -> fuentes/estacion_pnm.json y fuentes/copas_pnm.json
-Las lecturas «bad», «doubtful» y «missing» no se usan; «nc» (sin revisar todavía) se usa y se cuenta. Un día vale con 90 % o más de su tiempo medido.
+Las lecturas «bad», «doubtful» y «missing» no se usan, ni los huecos que la fuente rellenó por estimación; «nc» (sin revisar todavía) se usa y se cuenta. Un día vale con 90 % o más de su tiempo medido.
 Cada lectura resume el intervalo que termina en su hora, así que la de las 00:00 pertenece al día anterior."""
 import collections,csv,datetime as dt,io,json,math,sqlite3,sys,zipfile
 from pathlib import Path
@@ -12,7 +12,7 @@ def lee(z,n,c):
     for q in L:
         t=dt.datetime.strptime(q['datetime'],'%d/%m/%Y %H:%M:%S'); m=min(60,(t-prev).total_seconds()/60) if prev else 15; prev=t
         if m<=0: continue
-        v=float(q[c]); k=q['chk_note'].strip().lower(); yield (t-dt.timedelta(seconds=1)).date(),t,m,None if k in MAL or v<=-900 else v,k
+        v=float(q[c]); k=q['chk_note'].strip().lower(); yield (t-dt.timedelta(seconds=1)).date(),t,m,None if k in MAL or v<=-900 or float(q['raw'])<=-900 else v,k
 def dias(z,n,c,f):
     D=collections.defaultdict(list); K=collections.Counter()
     for d,t,m,v,k in lee(z,n,c): D[d].append((m,v)); K[k]+=1
