@@ -6,13 +6,13 @@
  },
  {
   "archivo": "datos/cientificos/README.md",
-  "bytes": 1148,
-  "sha256": "0045526b9dd89b335d585d4fc642d1f16fab3ac0cc9427f1cd44b7d400510092"
+  "bytes": 1877,
+  "sha256": "de3dfe2b9b57554bb49ccabaf7933f1494d32a0a1d07dcd37b890d61f380ea7f"
  },
  {
   "archivo": "datos/cientificos/metadatos.json",
-  "bytes": 1985,
-  "sha256": "6b026069334706184be8f552eec89fe66231d9e6394eb2c2828b435f343934b9"
+  "bytes": 2055,
+  "sha256": "246029648b79f7a7dc9f075b9ffe952f0f34a3a676a98f8acc6a7c4d0f96f01b"
  },
  {
   "archivo": "datos/cientificos/umbrales_clima.csv",
