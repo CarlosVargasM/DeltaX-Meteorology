@@ -6,7 +6,7 @@ Nueve variables en celdas de unos 50 kilómetros y lluvia en celdas de unos 10, 
 
 Resultados del tablero DeltaX para Panamá 2027. Son archivos nuevos: no cambian maestros, motores, SQL, workflows ni configuración. Los programas citan rutas del paquete del tablero. `consumo/` dice qué motor lee cada archivo. Condiciones de uso: `LICENCIA-DATOS.md`.
 
-**Clima proyectado a 2100.** Temperatura y lluvia por territorio en cinco modelos climáticos, de FAO GAEZ v5. Es una proyección.
+**Clima proyectado a 2060.** Temperatura y lluvia por territorio en cinco modelos climáticos, de FAO GAEZ v5. Es una proyección.
 
 | Archivo | Bytes | SHA-256 |
 |---|---:|---|
