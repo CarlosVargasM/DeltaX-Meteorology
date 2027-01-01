@@ -1,0 +1,8 @@
+# Licencia de los datos
+
+Vale para los archivos de esta carpeta. Leída en los documentos oficiales el 1 de enero de 2027.
+
+| Archivo | Fuente y licencia | Uso comercial |
+|---|---|---|
+| `datos/clima_diario.json` | NASA POWER. Uso libre; se pide cita | Sí |
+| `datos/lluvia_gpm.json` | NASA GPM IMERG. Uso libre; se pide cita | Sí |

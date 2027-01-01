@@ -2,6 +2,16 @@
  "fecha": "2027-01-01",
  "archivos": [
   {
+   "archivo": "LICENCIA-DATOS.md",
+   "bytes": 336,
+   "sha256": "9c4792c7b05a3ec9d24525d51c20b2828ff2e3733eb72b9a6d226a22504b092b"
+  },
+  {
+   "archivo": "consumo/README.md",
+   "bytes": 501,
+   "sha256": "40af26ccb7793351ef5d10cb607c5dc086cf9476368f580cf2bb6a4ac872131d"
+  },
+  {
    "archivo": "datos/clima_diario.json",
    "bytes": 1003348,
    "sha256": "11c3b7619369c1e469824ebd663b75a01524f5821ae6afaa9fb4c00c2c1ee850"
