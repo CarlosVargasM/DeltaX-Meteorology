@@ -4,7 +4,7 @@ Nueve variables en celdas de unos 50 kilómetros y lluvia en celdas de unos 10, 
 
 **Licencia y uso.** NASA POWER y GPM IMERG. Uso libre, con cita.
 
-Resultados del tablero DeltaX para Panamá 2027. Son archivos nuevos: no cambian maestros, motores, SQL, workflows ni configuración. Los programas citan rutas del paquete del tablero.
+Resultados del tablero DeltaX para Panamá 2027. Son archivos nuevos: no cambian maestros, motores, SQL, workflows ni configuración. Los programas citan rutas del paquete del tablero. La carpeta `consumo/` trae los formatos que leen los motores de DeltaX y el lector `leer.py`.
 
 | Archivo | Bytes | SHA-256 |
 |---|---:|---|
