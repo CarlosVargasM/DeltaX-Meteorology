@@ -1,0 +1,25 @@
+{
+ "fecha": "2027-01-01",
+ "archivos": [
+  {
+   "archivo": "datos/clima_diario.json",
+   "bytes": 1003348,
+   "sha256": "11c3b7619369c1e469824ebd663b75a01524f5821ae6afaa9fb4c00c2c1ee850"
+  },
+  {
+   "archivo": "datos/lluvia_gpm.json",
+   "bytes": 184569,
+   "sha256": "a5788004e623206bb805e0d7b7ca815fade178f9ae19e335f0c95f63042d8b68"
+  },
+  {
+   "archivo": "programas/clima_diario.py",
+   "bytes": 1801,
+   "sha256": "3150191ac72d9dfc9b26791b20a06e4971202cb7339151557a5f734017d1e8ca"
+  },
+  {
+   "archivo": "programas/lluvia_gpm.py",
+   "bytes": 1708,
+   "sha256": "e43a2f9c509b18ee32c4d00be6f35348386644a6c16e150dbfcea8e82f38e037"
+  }
+ ]
+}
